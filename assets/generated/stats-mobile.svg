@@ -8,7 +8,7 @@
 <text x="310" y="78" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="800">5</text>
 <rect x="20" y="99" width="360" height="42" rx="8" fill="#111c35"/>
 <text x="34" y="126" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">STARS RECEIVED</text>
-<text x="310" y="127" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="800">0</text>
+<text x="310" y="127" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="800">1</text>
 <rect x="20" y="148" width="360" height="42" rx="8" fill="#111c35"/>
 <text x="34" y="175" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">FORKS</text>
 <text x="310" y="176" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="800">0</text>
