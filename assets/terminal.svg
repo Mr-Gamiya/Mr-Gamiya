@@ -1,65 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" role="img" aria-labelledby="title desc">
-  <title id="title">Gamitha's Developer Workbench Terminal</title>
-  <desc id="desc">Animated dark terminal window showing Gamitha's developer profile, active tech stack, and rotating focus areas.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="242" viewBox="0 0 900 242" role="img" aria-labelledby="title desc">
+  <title id="title">Gamitha — Stealth Executive Console</title>
+  <desc id="desc">Pitch-black developer console displaying Gamitha's identity, architecture focus, and live animated build ticker.</desc>
   <defs>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#6ee7f9"/>
-      <stop offset="50%" stop-color="#60a5fa"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
+      <stop offset="0%" stop-color="#f5d08a"/>
+      <stop offset="50%" stop-color="#d4a24c"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
     </linearGradient>
     <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070e20"/>
-      <stop offset="100%" stop-color="#0f1b38"/>
+      <stop offset="0%" stop-color="#050609"/>
+      <stop offset="100%" stop-color="#0b0d14"/>
     </linearGradient>
   </defs>
 
-  <!-- Window Frame -->
-  <rect x="2" y="2" width="896" height="232" rx="18" fill="url(#screen)" stroke="#2c4975" stroke-width="1.5"/>
-  <path d="M22 2H878" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="2" y="2" width="896" height="238" rx="18" fill="url(#screen)" stroke="#1f2433" stroke-width="1.5"/>
+  <path d="M24 2H876" stroke="url(#edge)" stroke-width="2.5" stroke-linecap="round"/>
 
-  <!-- Title Bar -->
-  <circle cx="32" cy="28" r="5.5" fill="#f472b6"/>
-  <circle cx="52" cy="28" r="5.5" fill="#fbbf24"/>
-  <circle cx="72" cy="28" r="5.5" fill="#34d399"/>
-  <text x="102" y="33" fill="#94a3b8" font-family="Consolas,ui-monospace,monospace" font-size="13" font-weight="600">gamitha@savior-stack : ~/workbench</text>
-  <rect x="752" y="17" width="122" height="22" rx="11" fill="#10213f" stroke="#26456f"/>
+  <!-- Console Header Bar -->
+  <circle cx="32" cy="28" r="5" fill="#f5d08a"/>
+  <circle cx="50" cy="28" r="5" fill="#7dd3fc"/>
+  <circle cx="68" cy="28" r="5" fill="#334155"/>
+  <text x="96" y="32" fill="#8b95a8" font-family="Consolas,ui-monospace,monospace" font-size="12.5" font-weight="600">mr-gamiya // stealth-console</text>
+  <rect x="752" y="17" width="122" height="22" rx="11" fill="#0d111a" stroke="#242a3a"/>
   <circle cx="766" cy="28" r="3.5" fill="#34d399">
-    <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
   </circle>
-  <text x="777" y="32" fill="#94a3b8" font-family="Consolas,ui-monospace,monospace" font-size="11" font-weight="600">ONLINE · LIVE</text>
-  <path d="M18 48H882" stroke="#1e3256" stroke-width="1"/>
+  <text x="777" y="32" fill="#cbd5e1" font-family="Consolas,ui-monospace,monospace" font-size="10.5" font-weight="600">ACTIVE · SYNC</text>
+  <path d="M20 48H880" stroke="#181c28" stroke-width="1"/>
 
-  <!-- Static Profile Specs Block -->
-  <text x="28" y="76" fill="#6ee7f9" font-family="Consolas,ui-monospace,monospace" font-size="14" font-weight="700">$</text>
-  <text x="46" y="76" fill="#e2e8f0" font-family="Consolas,ui-monospace,monospace" font-size="14" font-weight="600">whoami --details</text>
+  <!-- Spec Output -->
+  <text x="28" y="76" fill="#f5d08a" font-family="Consolas,ui-monospace,monospace" font-size="13.5" font-weight="700">$</text>
+  <text x="46" y="76" fill="#f8fafc" font-family="Consolas,ui-monospace,monospace" font-size="13.5" font-weight="600">profile --inspect --stealth</text>
 
-  <g font-family="Consolas,ui-monospace,monospace" font-size="13.5">
-    <text x="46" y="102" fill="#a78bfa" font-weight="700">role     </text>
-    <text x="130" y="102" fill="#64748b">:</text>
-    <text x="148" y="102" fill="#dbeafe">Full-Stack Web &amp; Local Systems Tool Builder</text>
+  <g font-family="Consolas,ui-monospace,monospace" font-size="13.2">
+    <text x="46" y="103" fill="#f5d08a" font-weight="700">identity </text>
+    <text x="132" y="103" fill="#475569">::</text>
+    <text x="156" y="103" fill="#e2e8f0">Gamitha (Mr-Gamiya) · Savior Stack · Sri Lanka</text>
 
-    <text x="46" y="124" fill="#a78bfa" font-weight="700">stack    </text>
-    <text x="130" y="124" fill="#64748b">:</text>
-    <text x="148" y="124" fill="#6ee7f9">JavaScript · Firebase · PowerShell · Rust · Python · C++</text>
+    <text x="46" y="126" fill="#f5d08a" font-weight="700">focus    </text>
+    <text x="132" y="126" fill="#475569">::</text>
+    <text x="156" y="126" fill="#7dd3fc">Interactive Web Apps · Local Systems Tools · Smart Bots</text>
 
-    <text x="46" y="146" fill="#a78bfa" font-weight="700">shipping </text>
-    <text x="130" y="146" fill="#64748b">:</text>
-    <text x="148" y="146" fill="#dbeafe">LUMIRA '26 · MC Cheat Scanner · Aurora-MD-V1</text>
+    <text x="46" y="149" fill="#f5d08a" font-weight="700">mode     </text>
+    <text x="132" y="149" fill="#475569">::</text>
+    <text x="156" y="149" fill="#cbd5e1">Public Releases + Stealth Private Builds (metrics synced, names hidden)</text>
   </g>
 
-  <path d="M28 164H872" stroke="#192c4d" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M28 168H872" stroke="#191e2b" stroke-width="1" stroke-dasharray="3 5"/>
 
   <!-- Animated Rotating Focus Prompt -->
-  <text x="28" y="196" fill="#34d399" font-family="Consolas,ui-monospace,monospace" font-size="17" font-weight="700">&gt;</text>
-  <g font-family="Consolas,ui-monospace,monospace" font-size="16" fill="#f1f5f9">
-    <text x="52" y="196" opacity="1">Building interactive web experiences with JS &amp; Firebase<animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;.29;.33;.66;.69;.97;1" dur="12s" repeatCount="indefinite"/></text>
-    <text x="52" y="196" opacity="0">Engineering fast PowerShell &amp; Rust diagnostic utilities<animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;.29;.33;.62;.66;.97;1" dur="12s" repeatCount="indefinite"/></text>
-    <text x="52" y="196" opacity="0">Crafting smart automation &amp; WhatsApp bots (Aurora-MD)<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.29;.33;.62;.66;.97;1" dur="12s" repeatCount="indefinite"/></text>
+  <text x="28" y="200" fill="#7dd3fc" font-family="Consolas,ui-monospace,monospace" font-size="16" font-weight="700">&gt;</text>
+  <g font-family="Consolas,ui-monospace,monospace" font-size="15.5" fill="#f8fafc">
+    <text x="50" y="200" opacity="1">Architecting fast, polished web platforms &amp; cloud backends<animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;.29;.33;.66;.69;.97;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="50" y="200" opacity="0">Engineering precision local diagnostic &amp; security utilities<animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;.29;.33;.62;.66;.97;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="50" y="200" opacity="0">Building automation bots &amp; shipping stealth private projects<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.29;.33;.62;.66;.97;1" dur="12s" repeatCount="indefinite"/></text>
   </g>
 
-  <!-- Animated Progress Bar & Cursor -->
-  <rect x="28" y="212" width="844" height="4" rx="2" fill="#17284a"/>
-  <rect x="28" y="212" width="120" height="4" rx="2" fill="url(#edge)">
-    <animate attributeName="width" values="80;844;80" dur="12s" repeatCount="indefinite"/>
+  <!-- Liquid Gold Shimmer Bar -->
+  <rect x="28" y="217" width="844" height="3.5" rx="2" fill="#141824"/>
+  <rect x="28" y="217" width="110" height="3.5" rx="2" fill="url(#edge)">
+    <animate attributeName="width" values="90;844;90" dur="12s" repeatCount="indefinite"/>
   </rect>
 </svg>

@@ -1,130 +1,130 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
-  <title id="title">Gamitha — Developer Portfolio Banner</title>
-  <desc id="desc">Futuristic dark navy banner for Gamitha (Mr-Gamiya) with glowing cyan and violet geometry, orbital rings, and live status badge.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Gamitha — Luxury Stealth Black Developer Banner</title>
+  <desc id="desc">Pitch-black stealth luxury portfolio banner for Gamitha (Mr-Gamiya) with champagne gold and ice-blue geometry.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#060b18"/>
-      <stop offset="50%" stop-color="#0e1834"/>
-      <stop offset="100%" stop-color="#070c1c"/>
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="52%" stop-color="#0a0c13"/>
+      <stop offset="100%" stop-color="#050609"/>
     </linearGradient>
-    <linearGradient id="topEdge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#6ee7f9"/>
-      <stop offset="75%" stop-color="#a78bfa"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4a24c" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#f5d08a"/>
+      <stop offset="72%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0.2">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="48%" stop-color="#6ee7f9"/>
-      <stop offset="100%" stop-color="#c4b5fd"/>
+    <linearGradient id="goldMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4d6"/>
+      <stop offset="45%" stop-color="#f5d08a"/>
+      <stop offset="100%" stop-color="#b9832f"/>
     </linearGradient>
-    <linearGradient id="hexGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#6ee7f9"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0.15">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#f5d08a"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
     </linearGradient>
-    <radialGradient id="auraCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
-      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#060b18" stop-opacity="0"/>
+    <radialGradient id="goldAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4a24c" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="auraViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#060b18" stop-opacity="0"/>
+    <radialGradient id="iceAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#60a5fa" stroke-opacity="0.08" stroke-width="1"/>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#94a3b8" fill-opacity="0.16"/>
     </pattern>
-    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
+    <filter id="goldGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
       <feMerge>
-        <feMergeNode in="blur"/>
+        <feMergeNode in="b"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <clipPath id="cardClip">
-      <rect x="8" y="8" width="1184" height="364" rx="24"/>
+    <clipPath id="clipCard">
+      <rect x="8" y="8" width="1184" height="384" rx="22"/>
     </clipPath>
   </defs>
 
-  <!-- Outer frame -->
-  <rect x="8" y="8" width="1184" height="364" rx="24" fill="url(#bg)" stroke="#2b4570" stroke-width="1.5"/>
+  <!-- Base Monolith Frame -->
+  <rect x="8" y="8" width="1184" height="384" rx="22" fill="url(#bg)" stroke="#1f2433" stroke-width="1.5"/>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Background grid & ambient glows -->
-    <rect x="8" y="8" width="1184" height="364" fill="url(#grid)"/>
-    <circle cx="965" cy="188" r="300" fill="url(#auraCyan)"/>
-    <circle cx="190" cy="340" r="240" fill="url(#auraViolet)"/>
+  <g clip-path="url(#clipCard)">
+    <!-- Subtle micro-dot matrix & ambient rim lights -->
+    <rect x="8" y="8" width="1184" height="384" fill="url(#dots)"/>
+    <circle cx="962" cy="200" r="300" fill="url(#goldAura)"/>
+    <circle cx="140" cy="370" r="240" fill="url(#iceAura)"/>
 
-    <!-- Subtle horizontal HUD guide lines -->
-    <path d="M0 64H1200M0 318H1200" stroke="url(#topEdge)" stroke-opacity="0.32" stroke-width="1"/>
-    <path d="M770 42H1165M860 56H1165M810 338H1165" stroke="url(#topEdge)" stroke-opacity="0.38" stroke-width="1"/>
+    <!-- Precision horizon hairlines -->
+    <path d="M0 64H1200M0 336H1200" stroke="url(#goldLine)" stroke-opacity="0.26" stroke-width="1"/>
+    <path d="M760 44H1164M845 356H1164" stroke="url(#goldLine)" stroke-opacity="0.34" stroke-width="1"/>
 
-    <!-- Animated cyber orbital graphic on right -->
-    <g transform="translate(965, 190)">
-      <!-- Outer dashed ring rotating slowly -->
-      <circle r="144" fill="none" stroke="#a78bfa" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="5 11">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+    <!-- Sculpted Luxury Geometric Crest on Right -->
+    <g transform="translate(962, 200)">
+      <!-- Outer hairline ring rotating slowly -->
+      <circle r="146" fill="none" stroke="#d4a24c" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="2 10">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
       </circle>
-      <!-- Mid solid arc ring counter-rotating -->
-      <circle r="112" fill="none" stroke="#6ee7f9" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="88 32 24 32">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="30s" repeatCount="indefinite"/>
+      <!-- Ice-blue precision arc ring counter-rotating -->
+      <circle r="118" fill="none" stroke="#7dd3fc" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="72 38 18 38">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="36s" repeatCount="indefinite"/>
       </circle>
-      <!-- Inner tech ring -->
-      <circle r="76" fill="none" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="1"/>
-      <!-- Crosshairs -->
-      <path d="M-130 0H130M0 -130V130" stroke="#6ee7f9" stroke-opacity="0.16" stroke-width="1"/>
-      <!-- Glowing hexagon core -->
-      <polygon points="0,-64 55,-32 55,32 0,64 -55,32 -55,-32" fill="#0d1936" fill-opacity="0.65" stroke="url(#hexGrad)" stroke-width="2.2" filter="url(#softGlow)"/>
-      <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="none" stroke="#6ee7f9" stroke-opacity="0.45" stroke-width="1.2"/>
-      <!-- Center code icon </> -->
-      <path d="M-16 -10L-28 0L-16 10M16 -10L28 0L16 10M6 -14L-6 14" fill="none" stroke="#e2f8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <!-- Pulsing orbital nodes -->
-      <circle cx="112" cy="0" r="4.5" fill="#6ee7f9">
-        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite"/>
+      <!-- Inner gold calibration ring -->
+      <circle r="86" fill="none" stroke="#f5d08a" stroke-opacity="0.18" stroke-width="1"/>
+      <!-- Subtle axis crosshairs -->
+      <path d="M-136 0H136M0 -136V136" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+      <!-- Obsidian & Gold Diamond Monolith -->
+      <polygon points="0,-78 68,0 0,78 -68,0" fill="#090b11" fill-opacity="0.88" stroke="url(#goldMetal)" stroke-width="2" filter="url(#goldGlow)"/>
+      <polygon points="0,-54 47,0 0,54 -47,0" fill="none" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.2"/>
+      <!-- Precision Code Crest -->
+      <path d="M-15 -10L-27 0L-15 10M15 -10L27 0L15 10M5 -14L-5 14" fill="none" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Pulsing orbital jewels -->
+      <circle cx="118" cy="0" r="4" fill="#f5d08a">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="-55" cy="-96" r="3.5" fill="#c4b5fd">
-        <animate attributeName="opacity" values="1;0.3;1" dur="3.6s" repeatCount="indefinite"/>
+      <circle cx="-60" cy="-102" r="3.2" fill="#7dd3fc">
+        <animate attributeName="opacity" values="1;0.3;1" dur="3.8s" repeatCount="indefinite"/>
       </circle>
-      <circle cx="72" cy="86" r="3.5" fill="#34d399">
-        <animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/>
+      <circle cx="68" cy="96" r="3" fill="#f5d08a">
+        <animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.4s" repeatCount="indefinite"/>
       </circle>
     </g>
 
-    <!-- Floating ambient stars -->
-    <g fill="#6ee7f9">
-      <circle cx="618" cy="54" r="2" opacity="0.7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="4s" repeatCount="indefinite"/></circle>
-      <circle cx="712" cy="144" r="1.6" opacity="0.6"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.2s" repeatCount="indefinite"/></circle>
-      <circle cx="748" cy="284" r="2" opacity="0.7"><animate attributeName="opacity" values="0.3;1;0.3" dur="4.5s" repeatCount="indefinite"/></circle>
-      <circle cx="520" cy="306" r="1.5" opacity="0.5"/>
-      <circle cx="104" cy="48" r="1.5" opacity="0.5"/>
-    </g>
-
-    <!-- Animated scanning light beam along top border -->
-    <rect x="8" y="8" width="1184" height="3" fill="url(#topEdge)"/>
-    <rect x="-260" y="369" width="260" height="3" fill="url(#topEdge)" opacity="0.85">
-      <animate attributeName="x" values="-260;1200" dur="7s" repeatCount="indefinite"/>
+    <!-- Subtle top champagne-gold hairline & bottom shimmer beam -->
+    <rect x="8" y="8" width="1184" height="2.5" fill="url(#goldLine)"/>
+    <rect x="-240" y="389.5" width="240" height="2.5" fill="url(#goldLine)" opacity="0.85">
+      <animate attributeName="x" values="-240;1200" dur="8s" repeatCount="indefinite"/>
     </rect>
   </g>
 
-  <!-- Status Pill -->
-  <rect x="68" y="42" width="236" height="30" rx="15" fill="#101e3d" stroke="#2c4a78" stroke-width="1"/>
-  <circle cx="86" cy="57" r="4.5" fill="#34d399">
-    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+  <!-- Architectural Gold Corner Brackets -->
+  <g stroke="#d4a24c" stroke-width="2" fill="none" stroke-opacity="0.7">
+    <path d="M26 42V26H42"/>
+    <path d="M1158 26H1174V42"/>
+    <path d="M26 358V374H42"/>
+    <path d="M1158 374H1174V358"/>
+  </g>
+
+  <!-- Minimal Luxury Status Pill -->
+  <rect x="72" y="42" width="246" height="28" rx="14" fill="#0d1018" stroke="#2a2f40" stroke-width="1"/>
+  <circle cx="89" cy="56" r="4" fill="#34d399">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
   </circle>
-  <text x="100" y="61" fill="#cbd5e1" font-family="Consolas,ui-monospace,monospace" font-size="12" font-weight="600" letter-spacing="1.2">SAVIOR STACK · SRI LANKA</text>
+  <text x="103" y="60" fill="#cbd5e1" font-family="Consolas,ui-monospace,monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">SAVIOR STACK · SRI LANKA</text>
 
-  <!-- Main Hero Typography -->
-  <text x="68" y="114" fill="#6ee7f9" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="5">HELLO, I'M</text>
-  <text x="64" y="214" fill="url(#nameGrad)" font-family="Segoe UI,Arial,sans-serif" font-size="96" font-weight="800" letter-spacing="-3" filter="url(#softGlow)">GAMITHA</text>
-  <text x="68" y="258" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" letter-spacing="1.2">WEB EXPERIENCES · SYSTEMS &amp; AUTOMATION · BOTS</text>
+  <!-- Executive Hero Typography -->
+  <text x="72" y="114" fill="#f5d08a" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="5.5">SOFTWARE DEVELOPER &amp; BUILDER</text>
+  <text x="68" y="216" fill="url(#nameGrad)" font-family="Segoe UI,Arial,sans-serif" font-size="98" font-weight="800" letter-spacing="-3" filter="url(#goldGlow)">GAMITHA</text>
+  <text x="72" y="262" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="500" letter-spacing="2">WEB SYSTEMS  ·  LOCAL UTILITIES  ·  AUTOMATION</text>
 
-  <!-- Accent divider -->
-  <rect x="68" y="282" width="210" height="3" rx="1.5" fill="url(#hexGrad)"/>
+  <!-- Liquid Gold Accent Divider -->
+  <rect x="72" y="286" width="224" height="2.5" rx="1.2" fill="url(#goldMetal)"/>
 
-  <!-- Handle & mini tags -->
-  <text x="68" y="315" fill="#94a3b8" font-family="Consolas,ui-monospace,monospace" font-size="14" letter-spacing="1.5">github.com/Mr-Gamiya</text>
-  <rect x="290" y="297" width="96" height="24" rx="6" fill="#111f3f" stroke="#28436e"/>
-  <text x="338" y="313" text-anchor="middle" fill="#6ee7f9" font-family="Consolas,ui-monospace,monospace" font-size="11" font-weight="700">JS / FIREBASE</text>
-  <rect x="396" y="297" width="106" height="24" rx="6" fill="#111f3f" stroke="#28436e"/>
-  <text x="449" y="313" text-anchor="middle" fill="#a78bfa" font-family="Consolas,ui-monospace,monospace" font-size="11" font-weight="700">PS / RUST / PY</text>
+  <!-- Handle & Minimal Stealth Chips -->
+  <text x="72" y="320" fill="#8b95a8" font-family="Consolas,ui-monospace,monospace" font-size="14" letter-spacing="1.5">github.com/Mr-Gamiya</text>
+  <rect x="284" y="302" width="122" height="24" rx="6" fill="#0d1018" stroke="#2d3345"/>
+  <text x="345" y="318" text-anchor="middle" fill="#f5d08a" font-family="Consolas,ui-monospace,monospace" font-size="10.5" font-weight="700" letter-spacing="1">STEALTH EDITION</text>
+  <rect x="416" y="302" width="114" height="24" rx="6" fill="#0d1018" stroke="#26394d"/>
+  <text x="473" y="318" text-anchor="middle" fill="#7dd3fc" font-family="Consolas,ui-monospace,monospace" font-size="10.5" font-weight="700" letter-spacing="1">LIVE TELEMETRY</text>
 </svg>

@@ -1,33 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210" role="img" aria-labelledby="title">
-  <title id="title">Gamitha's Developer Workbench (Mobile)</title>
+  <title id="title">Gamitha — Stealth Console (Mobile)</title>
   <defs>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#6ee7f9"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
-    </linearGradient>
-    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070e20"/>
-      <stop offset="100%" stop-color="#0f1b38"/>
-    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f5d08a"/><stop offset="100%" stop-color="#7dd3fc"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#050609"/><stop offset="100%" stop-color="#0b0d14"/></linearGradient>
   </defs>
-  <rect x="2" y="2" width="536" height="206" rx="16" fill="url(#screen)" stroke="#2c4975" stroke-width="1.5"/>
-  <path d="M18 2H522" stroke="url(#edge)" stroke-width="3"/>
-  <circle cx="28" cy="24" r="4.5" fill="#f472b6"/>
-  <circle cx="44" cy="24" r="4.5" fill="#fbbf24"/>
-  <circle cx="60" cy="24" r="4.5" fill="#34d399"/>
-  <text x="82" y="28" fill="#94a3b8" font-family="Consolas,monospace" font-size="12">gamitha / workbench</text>
-  <path d="M16 42H524" stroke="#1e3256"/>
-  <text x="24" y="70" fill="#a78bfa" font-family="Consolas,monospace" font-size="12" font-weight="700">stack  :</text>
-  <text x="92" y="70" fill="#6ee7f9" font-family="Consolas,monospace" font-size="12">JS · Firebase · PS · Rust · Py</text>
-  <text x="24" y="94" fill="#a78bfa" font-family="Consolas,monospace" font-size="12" font-weight="700">builds :</text>
-  <text x="92" y="94" fill="#dbeafe" font-family="Consolas,monospace" font-size="12">LUMIRA '26 · MC Scanner · Aurora-MD</text>
-  <path d="M24 114H516" stroke="#192c4d" stroke-dasharray="4 4"/>
-  <text x="24" y="148" fill="#34d399" font-family="Consolas,monospace" font-size="16" font-weight="700">&gt;</text>
-  <g font-family="Consolas,monospace" font-size="14" fill="#f1f5f9">
-    <text x="44" y="148" opacity="1">Building web experiences with JS<animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;.29;.33;.66;.69;.97;1" dur="12s" repeatCount="indefinite"/></text>
-    <text x="44" y="148" opacity="0">Engineering PowerShell &amp; Rust tools<animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;.29;.33;.62;.66;.97;1" dur="12s" repeatCount="indefinite"/></text>
-    <text x="44" y="148" opacity="0">Crafting smart bots &amp; automation<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.29;.33;.62;.66;.97;1" dur="12s" repeatCount="indefinite"/></text>
+  <rect x="2" y="2" width="536" height="206" rx="16" fill="url(#screen)" stroke="#1f2433" stroke-width="1.5"/>
+  <path d="M18 2H522" stroke="url(#edge)" stroke-width="2.5"/>
+  <circle cx="28" cy="24" r="4.5" fill="#f5d08a"/><circle cx="44" cy="24" r="4.5" fill="#7dd3fc"/><circle cx="60" cy="24" r="4.5" fill="#334155"/>
+  <text x="82" y="28" fill="#8b95a8" font-family="Consolas,monospace" font-size="12">mr-gamiya // stealth-console</text>
+  <path d="M16 42H524" stroke="#181c28"/>
+  <text x="24" y="70" fill="#f5d08a" font-family="Consolas,monospace" font-size="12" font-weight="700">focus :</text>
+  <text x="86" y="70" fill="#7dd3fc" font-family="Consolas,monospace" font-size="12">Web Systems · Tools · Bots</text>
+  <text x="24" y="94" fill="#f5d08a" font-family="Consolas,monospace" font-size="12" font-weight="700">mode  :</text>
+  <text x="86" y="94" fill="#e2e8f0" font-family="Consolas,monospace" font-size="12">Public + Stealth Private Builds</text>
+  <path d="M24 114H516" stroke="#191e2b" stroke-dasharray="3 5"/>
+  <text x="24" y="148" fill="#7dd3fc" font-family="Consolas,monospace" font-size="15" font-weight="700">&gt;</text>
+  <g font-family="Consolas,monospace" font-size="14" fill="#f8fafc">
+    <text x="44" y="148" opacity="1">Architecting fast web platforms<animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;.29;.33;.66;.69;.97;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="44" y="148" opacity="0">Engineering local diagnostic tools<animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;.29;.33;.62;.66;.97;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="44" y="148" opacity="0">Shipping stealth private builds<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.29;.33;.62;.66;.97;1" dur="12s" repeatCount="indefinite"/></text>
   </g>
-  <rect x="24" y="172" width="492" height="4" rx="2" fill="#17284a"/>
-  <rect x="24" y="172" width="90" height="4" rx="2" fill="url(#edge)"><animate attributeName="width" values="60;492;60" dur="12s" repeatCount="indefinite"/></rect>
+  <rect x="24" y="172" width="492" height="3.5" rx="2" fill="#141824"/>
+  <rect x="24" y="172" width="90" height="3.5" rx="2" fill="url(#edge)"><animate attributeName="width" values="60;492;60" dur="12s" repeatCount="indefinite"/></rect>
 </svg>

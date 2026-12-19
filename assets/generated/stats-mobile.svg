@@ -1,36 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" aria-label="Live public GitHub statistics for Mr-Gamiya (mobile)">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320" role="img" aria-label="Live GitHub telemetry (mobile)">
 <defs>
   <linearGradient id="bg-statsm" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#060b18"/>
-    <stop offset="100%" stop-color="#0d1730"/>
+    <stop offset="0%" stop-color="#050507"/>
+    <stop offset="100%" stop-color="#0b0d14"/>
   </linearGradient>
   <linearGradient id="edge-statsm" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#6ee7f9"/>
-    <stop offset="50%" stop-color="#60a5fa"/>
-    <stop offset="100%" stop-color="#a78bfa"/>
+    <stop offset="0%" stop-color="#d4a24c" stop-opacity="0.25"/>
+    <stop offset="30%" stop-color="#f5d08a"/>
+    <stop offset="70%" stop-color="#7dd3fc"/>
+    <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.25"/>
   </linearGradient>
 </defs>
-<rect x="2" y="2" width="396" height="316" rx="18" fill="url(#bg-statsm)" stroke="#2c4975" stroke-width="1.5"/>
-<path d="M22 2H378" stroke="url(#edge-statsm)" stroke-width="3" stroke-linecap="round"/>
-<text x="20" y="36" fill="#6ee7f9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">GITHUB / PUBLIC OVERVIEW</text>
-<rect x="20" y="52" width="360" height="42" rx="10" fill="#0f1c38" stroke="#243d68"/>
-<rect x="20" y="62" width="4" height="22" rx="2" fill="#6ee7f9"/>
-<text x="36" y="78" fill="#8fa7c9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">PUBLIC REPOS</text>
-<text x="364" y="79" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="20" font-weight="800" text-anchor="end">5</text>
-<rect x="20" y="102" width="360" height="42" rx="10" fill="#0f1c38" stroke="#243d68"/>
-<rect x="20" y="112" width="4" height="22" rx="2" fill="#fbbf24"/>
-<text x="36" y="128" fill="#8fa7c9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">STARS EARNED</text>
-<text x="364" y="129" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="20" font-weight="800" text-anchor="end">1</text>
-<rect x="20" y="152" width="360" height="42" rx="10" fill="#0f1c38" stroke="#243d68"/>
-<rect x="20" y="162" width="4" height="22" rx="2" fill="#a78bfa"/>
-<text x="36" y="178" fill="#8fa7c9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">FOLLOWERS</text>
-<text x="364" y="179" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="20" font-weight="800" text-anchor="end">4</text>
-<rect x="20" y="202" width="360" height="42" rx="10" fill="#0f1c38" stroke="#243d68"/>
-<rect x="20" y="212" width="4" height="22" rx="2" fill="#34d399"/>
-<text x="36" y="228" fill="#8fa7c9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">YEAR CONTRIBUTIONS</text>
-<text x="364" y="229" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="20" font-weight="800" text-anchor="end">40</text>
-<rect x="20" y="252" width="360" height="42" rx="10" fill="#0f1c38" stroke="#243d68"/>
-<rect x="20" y="262" width="4" height="22" rx="2" fill="#f472b6"/>
-<text x="36" y="278" fill="#8fa7c9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">LONGEST STREAK</text>
-<text x="364" y="279" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="20" font-weight="800" text-anchor="end">1d</text>
+<rect x="2" y="2" width="396" height="316" rx="18" fill="url(#bg-statsm)" stroke="#202636" stroke-width="1.5"/>
+<path d="M26 2H374" stroke="url(#edge-statsm)" stroke-width="2.5" stroke-linecap="round"/>
+<text x="20" y="36" fill="#f5d08a" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">TELEMETRY // METRICS</text>
+<rect x="20" y="52" width="360" height="42" rx="10" fill="#0c0e16" stroke="#1e2332"/>
+<rect x="20" y="62" width="3.5" height="22" rx="1.8" fill="#f5d08a"/>
+<text x="36" y="78" fill="#94a3b8" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">REPOSITORIES</text>
+<text x="364" y="79" fill="#f8fafc" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="20" font-weight="800" text-anchor="end">5</text>
+<rect x="20" y="102" width="360" height="42" rx="10" fill="#0c0e16" stroke="#1e2332"/>
+<rect x="20" y="112" width="3.5" height="22" rx="1.8" fill="#7dd3fc"/>
+<text x="36" y="128" fill="#94a3b8" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">CONTRIBUTIONS</text>
+<text x="364" y="129" fill="#f8fafc" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="20" font-weight="800" text-anchor="end">41</text>
+<rect x="20" y="152" width="360" height="42" rx="10" fill="#0c0e16" stroke="#1e2332"/>
+<rect x="20" y="162" width="3.5" height="22" rx="1.8" fill="#f5d08a"/>
+<text x="36" y="178" fill="#94a3b8" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">LANGUAGES</text>
+<text x="364" y="179" fill="#f8fafc" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="20" font-weight="800" text-anchor="end">8</text>
+<rect x="20" y="202" width="360" height="42" rx="10" fill="#0c0e16" stroke="#1e2332"/>
+<rect x="20" y="212" width="3.5" height="22" rx="1.8" fill="#7dd3fc"/>
+<text x="36" y="228" fill="#94a3b8" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">STARS EARNED</text>
+<text x="364" y="229" fill="#f8fafc" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="20" font-weight="800" text-anchor="end">1</text>
+<rect x="20" y="252" width="360" height="42" rx="10" fill="#0c0e16" stroke="#1e2332"/>
+<rect x="20" y="262" width="3.5" height="22" rx="1.8" fill="#f5d08a"/>
+<text x="36" y="278" fill="#94a3b8" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">LONGEST STREAK</text>
+<text x="364" y="279" fill="#f8fafc" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="20" font-weight="800" text-anchor="end">1d</text>
 </svg>
