@@ -420,7 +420,12 @@ function liquidDefs(uid) {
     <stop offset="100%" stop-color="#ffffff" stop-opacity="0.30"/>
   </linearGradient>
   <linearGradient id="dome-${uid}" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.20"/>
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sweep-${uid}" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#ffffff" stop-opacity="0.24"/>
     <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
   </linearGradient>
   <filter id="shadow-${uid}" x="-10%" y="-10%" width="120%" height="130%">
@@ -509,13 +514,23 @@ ${liquidDefs("bd")}
 <clipPath id="tr-bd"><rect x="562" y="24" width="314" height="176" rx="22"/></clipPath>
 <clipPath id="bt-bd"><rect x="24" y="216" width="852" height="194" rx="22"/></clipPath>
 
-<!-- Tahoe Refractive Wallpaper Frame -->
-<rect x="4" y="4" width="892" height="426" rx="28" fill="url(#tahoe-bd)" stroke="url(#rim-bd)" stroke-opacity="0.52" stroke-width="1.4"/>
+<!-- Tahoe Refractive Wallpaper Frame with Living Drifting Liquid Orbs -->
+<rect x="4" y="4" width="892" height="426" rx="28" fill="url(#tahoe-bd)" stroke="url(#rim-bd)" stroke-opacity="0.54" stroke-width="1.4"/>
 <g clip-path="url(#outer-bd)">
-  <circle cx="170" cy="110" r="260" fill="url(#orb1-bd)"/>
-  <circle cx="770" cy="120" r="240" fill="url(#orb2-bd)"/>
-  <circle cx="480" cy="370" r="280" fill="url(#orb3-bd)"/>
-  <circle cx="140" cy="360" r="190" fill="url(#orb4-bd)"/>
+  <circle cx="170" cy="110" r="260" fill="url(#orb1-bd)">
+    <animate attributeName="cx" values="140;280;140" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="cy" values="90;160;90" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </circle>
+  <circle cx="770" cy="120" r="240" fill="url(#orb2-bd)">
+    <animate attributeName="cx" values="790;640;790" dur="15s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="cy" values="100;190;100" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </circle>
+  <circle cx="480" cy="370" r="280" fill="url(#orb3-bd)">
+    <animate attributeName="cx" values="400;580;400" dur="16s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </circle>
+  <circle cx="140" cy="360" r="190" fill="url(#orb4-bd)">
+    <animate attributeName="cy" values="370;280;370" dur="13s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </circle>
 </g>
 
 <!-- TOP-LEFT LIQUID GLASS TILE: Contributions & Commits -->
@@ -524,10 +539,17 @@ ${liquidDefs("bd")}
 </g>
 <g clip-path="url(#tl-bd)">
   <ellipse cx="285" cy="14" rx="310" ry="54" fill="url(#dome-bd)"/>
+  <rect x="-180" y="20" width="150" height="190" fill="url(#sweep-bd)" transform="skewX(-20)">
+    <animate attributeName="x" values="-180;760" dur="8s" repeatCount="indefinite"/>
+  </rect>
 </g>
 ${label(42, 52, "Contributions & Commits", { size: 13.5, color: FROST_TEXT, opacity: 0.9, weight: 700 })}
 <rect x="386" y="34" width="142" height="26" rx="13" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="0.9"/>
-<circle cx="402" cy="47" r="3.8" fill="${MINT}"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="402" cy="47" r="4" fill="none" stroke="${MINT}" stroke-width="1.4">
+  <animate attributeName="r" values="4;9;4" dur="2.6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.85;0;0.85" dur="2.6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="402" cy="47" r="3.6" fill="${MINT}"/>
 ${label(414, 51, scopePill, { size: 10.5, color: WHITE, weight: 600 })}
 ${label(42, 100, String(metrics.total), { size: 42, color: WHITE, weight: 800 })}
 ${label(totalLabelX, 85, "past-year contributions", { size: 13.5, color: WHITE, weight: 600 })}
@@ -540,6 +562,9 @@ ${commitPillSvg.join("\n")}
 </g>
 <g clip-path="url(#tr-bd)">
   <ellipse cx="719" cy="14" rx="200" ry="52" fill="url(#dome-bd)"/>
+  <rect x="400" y="20" width="130" height="190" fill="url(#sweep-bd)" transform="skewX(-20)">
+    <animate attributeName="x" values="400;1060" dur="8s" begin="1.4s" repeatCount="indefinite"/>
+  </rect>
 </g>
 ${label(580, 52, "Repositories & Impact", { size: 13.5, color: FROST_TEXT, opacity: 0.9, weight: 700 })}
 ${iconSvg("repo", 840, 38, ICE)}
@@ -565,15 +590,21 @@ ${label(786, 169, "Langs", { size: 10.5, color: FROST_MUTED, opacity: 0.82, weig
 </g>
 <g clip-path="url(#bt-bd)">
   <ellipse cx="450" cy="204" rx="480" ry="56" fill="url(#dome-bd)"/>
+  <rect x="-200" y="210" width="170" height="210" fill="url(#sweep-bd)" transform="skewX(-20)">
+    <animate attributeName="x" values="-200;1120" dur="9.5s" begin="2.5s" repeatCount="indefinite"/>
+  </rect>
 </g>
 ${label(42, 244, "Code DNA · Top Languages", { size: 13.5, color: FROST_TEXT, opacity: 0.9, weight: 700 })}
 ${label(856, 244, summary.hasPrivateAccess ? "Public + Private · Zero code leak" : "Public original repositories", { size: 11, color: ICE, opacity: 0.72, weight: 500, anchor: "end" })}
 
-<!-- Crystal Glass Donut Ring -->
+<!-- Crystal Glass Donut Ring with Orbiting Specular Halo -->
 <circle cx="${cx}" cy="${cy}" r="${radius}" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" stroke-width="14"/>
 <g transform="rotate(-90 ${cx} ${cy})">
   ${donutSlices.join("\n  ")}
 </g>
+<circle cx="${cx}" cy="${cy}" r="${radius + 9}" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="48 340" stroke-linecap="round">
+  <animateTransform attributeName="transform" type="rotate" from="0 ${cx} ${cy}" to="360 ${cx} ${cy}" dur="10s" repeatCount="indefinite"/>
+</circle>
 <circle cx="${cx}" cy="${cy}" r="${radius - 9}" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
 ${label(cx, cy + 5, String(langCount), { size: 28, color: WHITE, weight: 800, anchor: "middle" })}
 ${label(cx, cy + 21, "LANGUAGES", { size: 9.2, color: ICE, opacity: 0.85, weight: 700, anchor: "middle", spacing: 0.9 })}
@@ -627,14 +658,14 @@ function renderShowcase(featured, privateTotal) {
     clips.push(`<clipPath id="sc-${idx}"><rect x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="20"/></clipPath>`);
     cards.push(
       `<g filter="url(#shadow-sc)"><rect x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="20" fill="url(#glass-sc)" stroke="url(#rim-sc)" stroke-width="1.3"/></g>`,
-      `<g clip-path="url(#sc-${idx})"><ellipse cx="${x + cardW / 2}" cy="${y - 8}" rx="${cardW * 0.65}" ry="46" fill="url(#dome-sc)"/></g>`,
+      `<g clip-path="url(#sc-${idx})"><ellipse cx="${x + cardW / 2}" cy="${y - 8}" rx="${cardW * 0.65}" ry="46" fill="url(#dome-sc)"/><rect x="${x - 140}" y="${y - 10}" width="110" height="${cardH + 20}" fill="url(#sweep-sc)" transform="skewX(-20)"><animate attributeName="x" values="${x - 140};${x + cardW + 140}" dur="7.5s" begin="${(idx * 1.1).toFixed(1)}s" repeatCount="indefinite"/></rect></g>`,
       iconSvg("repo", x + 18, y + 18, accent),
       label(x + 42, y + 32, title, { size: 15, color: WHITE, weight: 700 }),
       ...lines.map((line, li) =>
         label(x + 18, y + 58 + li * 16.5, line, { size: 11.4, color: FROST_TEXT, opacity: 0.82, weight: 500 }),
       ),
       `<path d="M${x + 18} ${y + 114}H${x + cardW - 18}" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>`,
-      `<circle cx="${x + 23}" cy="${y + 132}" r="4.5" fill="${accent}"/>`,
+      `<circle cx="${x + 23}" cy="${y + 132}" r="4.5" fill="${accent}"><animate attributeName="opacity" values="0.55;1;0.55" dur="3.2s" begin="${(idx * 0.8).toFixed(1)}s" repeatCount="indefinite"/></circle>`,
       label(x + 34, y + 136, tagText, { size: 11, color: WHITE, weight: 600 }),
       label(x + cardW - 18, y + 136, `★ ${repo.stargazers_count} · ${updated}`, {
         size: 10.5,
@@ -655,11 +686,17 @@ ${liquidDefs("sc")}
 <clipPath id="outer-sc"><rect x="4" y="4" width="892" height="${height - 8}" rx="28"/></clipPath>
 ${clips.join("\n")}
 
-<rect x="4" y="4" width="892" height="${height - 8}" rx="28" fill="url(#tahoe-sc)" stroke="url(#rim-sc)" stroke-opacity="0.52" stroke-width="1.4"/>
+<rect x="4" y="4" width="892" height="${height - 8}" rx="28" fill="url(#tahoe-sc)" stroke="url(#rim-sc)" stroke-opacity="0.54" stroke-width="1.4"/>
 <g clip-path="url(#outer-sc)">
-  <circle cx="150" cy="60" r="220" fill="url(#orb1-sc)"/>
-  <circle cx="760" cy="180" r="230" fill="url(#orb2-sc)"/>
-  <circle cx="450" cy="210" r="200" fill="url(#orb3-sc)"/>
+  <circle cx="150" cy="60" r="220" fill="url(#orb1-sc)">
+    <animate attributeName="cx" values="120;280;120" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </circle>
+  <circle cx="760" cy="180" r="230" fill="url(#orb2-sc)">
+    <animate attributeName="cx" values="780;610;780" dur="15s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </circle>
+  <circle cx="450" cy="210" r="200" fill="url(#orb3-sc)">
+    <animate attributeName="cy" values="220;130;220" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </circle>
 </g>
 
 ${label(28, 41, "Public Showcase", { size: 15, color: WHITE, weight: 700 })}

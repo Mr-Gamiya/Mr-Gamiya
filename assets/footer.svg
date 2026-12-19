@@ -1,44 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-labelledby="title">
-  <title id="title">Gamitha — Liquid Glass Dock Footer</title>
+  <title id="title">Gamitha — Animated Liquid Glass Dock Footer</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#071024"/>
+      <stop offset="0%" stop-color="#060f22"/>
       <stop offset="50%" stop-color="#0e2044"/>
-      <stop offset="100%" stop-color="#071024"/>
+      <stop offset="100%" stop-color="#060f22"/>
     </linearGradient>
-    <radialGradient id="dockGlow1" cx="30%" cy="50%" r="45%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#071024" stop-opacity="0"/>
+    <radialGradient id="dockGlow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#060f22" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="dockGlow2" cx="72%" cy="50%" r="45%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#071024" stop-opacity="0"/>
+    <radialGradient id="dockGlow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#060f22" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="dockGlass" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.21"/>
       <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.06"/>
     </linearGradient>
     <linearGradient id="dockRim" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
-      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.50"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.76"/>
+      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="dockShimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="clip"><rect x="6" y="6" width="1188" height="116" rx="28"/></clipPath>
     <clipPath id="pillClip"><rect x="250" y="24" width="700" height="80" rx="40"/></clipPath>
   </defs>
 
-  <rect x="6" y="6" width="1188" height="116" rx="28" fill="url(#bg)" stroke="url(#dockRim)" stroke-opacity="0.48" stroke-width="1.4"/>
+  <rect x="6" y="6" width="1188" height="116" rx="28" fill="url(#bg)" stroke="url(#dockRim)" stroke-opacity="0.52" stroke-width="1.4"/>
   <g clip-path="url(#clip)">
-    <rect x="6" y="6" width="1188" height="116" fill="url(#dockGlow1)"/>
-    <rect x="6" y="6" width="1188" height="116" fill="url(#dockGlow2)"/>
+    <!-- Smooth Drifting Liquid Orbs Behind Dock -->
+    <circle cx="340" cy="64" r="260" fill="url(#dockGlow1)">
+      <animate attributeName="cx" values="280;560;280" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    </circle>
+    <circle cx="860" cy="64" r="250" fill="url(#dockGlow2)">
+      <animate attributeName="cx" values="920;640;920" dur="13s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    </circle>
   </g>
 
   <!-- Floating Apple Liquid Glass Dock Capsule -->
   <rect x="250" y="24" width="700" height="80" rx="40" fill="url(#dockGlass)" stroke="url(#dockRim)" stroke-width="1.5"/>
   <g clip-path="url(#pillClip)">
-    <ellipse cx="600" cy="18" rx="340" ry="34" fill="#ffffff" fill-opacity="0.16"/>
+    <ellipse cx="600" cy="18" rx="340" ry="34" fill="#ffffff" fill-opacity="0.18"/>
+    <!-- Gliding Specular Light Sweep across Dock -->
+    <rect x="100" y="20" width="160" height="90" fill="url(#dockShimmer)" transform="skewX(-22)">
+      <animate attributeName="x" values="100;1060" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
   <text x="600" y="60" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1.2">Keep Shipping · Keep Exploring</text>
-  <text x="600" y="84" text-anchor="middle" fill="#e0f2fe" fill-opacity="0.72" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="500">Gamitha (Mr-Gamiya) · Auto-synced daily via GitHub Actions</text>
+  <text x="600" y="84" text-anchor="middle" fill="#e0f2fe" fill-opacity="0.76" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="500">Gamitha (Mr-Gamiya) · Auto-synced daily via GitHub Actions</text>
 </svg>
