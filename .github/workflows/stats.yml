@@ -21,7 +21,7 @@ jobs:
       - name: Build factual GitHub cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/build_profile_assets.py
+        run: node scripts/build_profile_assets.mjs
       - name: Publish generated cards
         run: |
           git config user.name 'github-actions[bot]'

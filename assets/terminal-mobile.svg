@@ -1,18 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="182" viewBox="0 0 400 182" role="img" aria-labelledby="title desc">
-  <title id="title">Gamitha's animated developer workbench</title>
-  <desc id="desc">A compact dark terminal card cycling through web experiences and practical tools.</desc>
-  <defs><linearGradient id="edge" x2="1"><stop stop-color="#6ee7f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
-  <rect x="3" y="3" width="394" height="176" rx="16" fill="#0b1228" stroke="#385a80"/>
-  <path d="M20 3H380" stroke="url(#edge)" stroke-width="3"/>
-  <circle cx="28" cy="29" r="4" fill="#a78bfa"/><circle cx="45" cy="29" r="4" fill="#60a5fa"/><circle cx="62" cy="29" r="4" fill="#6ee7f9"/>
-  <text x="82" y="34" fill="#91a8c8" font-family="Consolas,monospace" font-size="12">gamitha / workbench</text>
-  <path d="M20 52H380" stroke="#314565"/>
-  <text x="22" y="92" fill="#6ee7f9" font-family="Consolas,monospace" font-size="18" font-weight="700">&gt;</text>
-  <g font-family="Consolas,monospace" font-size="15" fill="#dbeafe">
-    <text x="45" y="92" opacity="1">building web experiences<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.43;.5;.93;1" dur="8s" repeatCount="indefinite"/></text>
-    <text x="45" y="92" opacity="0">creating practical tools<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.43;.5;.93;1" dur="8s" repeatCount="indefinite"/></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210" role="img" aria-labelledby="title">
+  <title id="title">Gamitha's Developer Workbench (Mobile)</title>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6ee7f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e20"/>
+      <stop offset="100%" stop-color="#0f1b38"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="536" height="206" rx="16" fill="url(#screen)" stroke="#2c4975" stroke-width="1.5"/>
+  <path d="M18 2H522" stroke="url(#edge)" stroke-width="3"/>
+  <circle cx="28" cy="24" r="4.5" fill="#f472b6"/>
+  <circle cx="44" cy="24" r="4.5" fill="#fbbf24"/>
+  <circle cx="60" cy="24" r="4.5" fill="#34d399"/>
+  <text x="82" y="28" fill="#94a3b8" font-family="Consolas,monospace" font-size="12">gamitha / workbench</text>
+  <path d="M16 42H524" stroke="#1e3256"/>
+  <text x="24" y="70" fill="#a78bfa" font-family="Consolas,monospace" font-size="12" font-weight="700">stack  :</text>
+  <text x="92" y="70" fill="#6ee7f9" font-family="Consolas,monospace" font-size="12">JS · Firebase · PS · Rust · Py</text>
+  <text x="24" y="94" fill="#a78bfa" font-family="Consolas,monospace" font-size="12" font-weight="700">builds :</text>
+  <text x="92" y="94" fill="#dbeafe" font-family="Consolas,monospace" font-size="12">LUMIRA '26 · MC Scanner · Aurora-MD</text>
+  <path d="M24 114H516" stroke="#192c4d" stroke-dasharray="4 4"/>
+  <text x="24" y="148" fill="#34d399" font-family="Consolas,monospace" font-size="16" font-weight="700">&gt;</text>
+  <g font-family="Consolas,monospace" font-size="14" fill="#f1f5f9">
+    <text x="44" y="148" opacity="1">Building web experiences with JS<animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;.29;.33;.66;.69;.97;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="44" y="148" opacity="0">Engineering PowerShell &amp; Rust tools<animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;.29;.33;.62;.66;.97;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="44" y="148" opacity="0">Crafting smart bots &amp; automation<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.29;.33;.62;.66;.97;1" dur="12s" repeatCount="indefinite"/></text>
   </g>
-  <rect x="22" y="123" width="45" height="3" rx="2" fill="#6ee7f9"><animate attributeName="width" values="45;220;45" dur="8s" repeatCount="indefinite"/></rect>
-  <text x="22" y="155" fill="#91a8c8" font-family="Consolas,monospace" font-size="11">STATUS / BUILDING IN PUBLIC</text>
-  <circle cx="365" cy="149" r="4" fill="#6ee7f9"><animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/></circle>
+  <rect x="24" y="172" width="492" height="4" rx="2" fill="#17284a"/>
+  <rect x="24" y="172" width="90" height="4" rx="2" fill="url(#edge)"><animate attributeName="width" values="60;492;60" dur="12s" repeatCount="indefinite"/></rect>
 </svg>

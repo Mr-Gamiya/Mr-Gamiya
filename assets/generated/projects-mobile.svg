@@ -1,14 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="345" viewBox="0 0 400 345" role="img" aria-label="Featured original GitHub repositories, mobile layout">
-<defs><linearGradient id="edge"><stop stop-color="#6ee7f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
-<rect x="2" y="2" width="396" height="341" rx="18" fill="#0b1228" stroke="#365675"/>
-<path d="M20 2H380" stroke="url(#edge)" stroke-width="3"/>
-<text x="20" y="36" fill="#6ee7f9" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">FEATURED / ORIGINAL PROJECTS</text>
-<rect x="20" y="50" width="360" height="125" rx="11" fill="#111c35" stroke="#253e5f"/>
-<text x="34" y="79" fill="#6ee7f9" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">LUMIRA ’26</text>
-<text x="34" y="108" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500">Event tickets, QR scanning &amp; admin tools</text>
-<text x="34" y="146" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="500">JavaScript  ·  ★ 0  ·  Forks 0</text>
-<rect x="20" y="187" width="360" height="125" rx="11" fill="#111c35" stroke="#253e5f"/>
-<text x="34" y="216" fill="#6ee7f9" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">Minecraft Cheat Scanner</text>
-<text x="34" y="245" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500">Read only local PowerShell scanner</text>
-<text x="34" y="283" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="500">PowerShell  ·  ★ 0  ·  Forks 0</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="488" viewBox="0 0 400 488" role="img" aria-label="Featured original public repositories (mobile)">
+<defs>
+  <linearGradient id="bg-projm" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#060b18"/>
+    <stop offset="100%" stop-color="#0d1730"/>
+  </linearGradient>
+  <linearGradient id="edge-projm" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#6ee7f9"/>
+    <stop offset="50%" stop-color="#60a5fa"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+</defs>
+<rect x="2" y="2" width="396" height="484" rx="18" fill="url(#bg-projm)" stroke="#2c4975" stroke-width="1.5"/>
+<path d="M22 2H378" stroke="url(#edge-projm)" stroke-width="3" stroke-linecap="round"/>
+<text x="20" y="36" fill="#6ee7f9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">FEATURED / PUBLIC PROJECTS</text>
+<rect x="20" y="52" width="360" height="128" rx="12" fill="#0f1c38" stroke="#243d68"/>
+<rect x="34" y="52" width="48" height="3" rx="1.5" fill="#facc15"/>
+<text x="34" y="82" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="15" font-weight="700">LUMIRA ’26</text>
+<text x="34" y="106" fill="#8fa7c9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11.5" font-weight="500">Event ticketing, QR generation &amp; scanner,</text>
+<text x="34" y="123" fill="#8fa7c9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11.5" font-weight="500">PDF/email delivery, and live Firebase admin</text>
+<circle cx="40" cy="156" r="4.5" fill="#facc15"/>
+<text x="51" y="160" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11" font-weight="600">JavaScript · Firebase</text>
+<text x="366" y="160" fill="#5e789c" font-family="Consolas,ui-monospace,monospace" font-size="10.5" font-weight="600" text-anchor="end">★ 0 · Sep 2026</text>
+<rect x="20" y="192" width="360" height="128" rx="12" fill="#0f1c38" stroke="#243d68"/>
+<rect x="34" y="192" width="48" height="3" rx="1.5" fill="#38bdf8"/>
+<text x="34" y="222" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="15" font-weight="700">Minecraft Cheat Scanner</text>
+<text x="34" y="246" fill="#8fa7c9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11.5" font-weight="500">Portable, read-only local scanner for</text>
+<text x="34" y="263" fill="#8fa7c9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11.5" font-weight="500">Minecraft Java profiles, mods, and runtime</text>
+<circle cx="40" cy="296" r="4.5" fill="#38bdf8"/>
+<text x="51" y="300" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11" font-weight="600">PowerShell · Rust</text>
+<text x="366" y="300" fill="#5e789c" font-family="Consolas,ui-monospace,monospace" font-size="10.5" font-weight="600" text-anchor="end">★ 0 · Oct 2026</text>
+<rect x="20" y="332" width="360" height="128" rx="12" fill="#0f1c38" stroke="#243d68"/>
+<rect x="34" y="332" width="48" height="3" rx="1.5" fill="#6ee7f9"/>
+<text x="34" y="362" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="15" font-weight="700">Aurora-MD-V1</text>
+<text x="34" y="386" fill="#8fa7c9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11.5" font-weight="500">Aurora MD WhatsApp bot project — lightweight</text>
+<text x="34" y="403" fill="#8fa7c9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11.5" font-weight="500">automation and messaging assistant.</text>
+<circle cx="40" cy="436" r="4.5" fill="#6ee7f9"/>
+<text x="51" y="440" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11" font-weight="600">WhatsApp Bot</text>
+<text x="366" y="440" fill="#5e789c" font-family="Consolas,ui-monospace,monospace" font-size="10.5" font-weight="600" text-anchor="end">★ 1 · Dec 2026</text>
 </svg>

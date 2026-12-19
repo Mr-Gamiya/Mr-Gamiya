@@ -1,7 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="title">
   <title id="title">Thanks for visiting — keep building</title>
-  <defs><linearGradient id="bg" x2="1"><stop stop-color="#080b1b"/><stop offset=".5" stop-color="#11213c"/><stop offset="1" stop-color="#080b1b"/></linearGradient><linearGradient id="wave" x2="1"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#6ee7f9"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient></defs>
-  <rect x="8" y="8" width="1184" height="84" rx="18" fill="url(#bg)" stroke="#3b5c89" stroke-opacity=".6"/>
-  <path d="M18 24Q210 2 408 23T798 23T1182 23" fill="none" stroke="url(#wave)" stroke-width="2"><animate attributeName="opacity" values=".35;1;.35" dur="5s" repeatCount="indefinite"/></path>
-  <text x="600" y="62" text-anchor="middle" fill="#d4e6ff" font-family="Segoe UI,Arial,sans-serif" font-size="19" letter-spacing="2">THANKS FOR VISITING · KEEP BUILDING</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#060b18"/>
+      <stop offset="50%" stop-color="#101d3b"/>
+      <stop offset="100%" stop-color="#060b18"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#6ee7f9"/>
+      <stop offset="65%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#6ee7f9" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="8" y="8" width="1184" height="104" rx="20"/>
+    </clipPath>
+  </defs>
+  <rect x="8" y="8" width="1184" height="104" rx="20" fill="url(#bg)" stroke="#2b4570" stroke-width="1.5"/>
+  <g clip-path="url(#footClip)">
+    <path d="M12 30 Q210 6 408 28 T804 28 T1188 28" fill="none" stroke="url(#wave1)" stroke-width="2.2">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="4.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M12 94 Q250 112 500 92 T980 92 T1188 94" fill="none" stroke="url(#wave2)" stroke-width="1.6">
+      <animate attributeName="opacity" values="0.8;0.25;0.8" dur="5.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="600" y="58" text-anchor="middle" fill="#e2f1ff" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3.5">THANKS FOR VISITING · KEEP BUILDING</text>
+  <text x="600" y="83" text-anchor="middle" fill="#7c96bb" font-family="Consolas,ui-monospace,monospace" font-size="12" letter-spacing="2">CRAFTED BY GAMITHA (MR-GAMIYA) · AUTO-UPDATED DAILY VIA GITHUB ACTIONS</text>
 </svg>

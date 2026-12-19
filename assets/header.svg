@@ -1,35 +1,130 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Gamitha — developer portfolio</title>
-  <desc id="desc">A dark navy futuristic banner with cyan and violet light, a glowing grid, and Gamitha's name.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Gamitha — Developer Portfolio Banner</title>
+  <desc id="desc">Futuristic dark navy banner for Gamitha (Mr-Gamiya) with glowing cyan and violet geometry, orbital rings, and live status badge.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070c1a"/><stop offset=".52" stop-color="#101a35"/><stop offset="1" stop-color="#080b1b"/></linearGradient>
-    <linearGradient id="line" x2="1"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".48" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
-    <linearGradient id="name" x2="1"><stop stop-color="#e8faff"/><stop offset=".5" stop-color="#6ee7f9"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
-    <radialGradient id="aura"><stop stop-color="#2563eb" stop-opacity=".32"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#5b7db1" stroke-opacity=".11"/></pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
-    <clipPath id="card"><rect x="8" y="8" width="1184" height="344" rx="23"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b18"/>
+      <stop offset="50%" stop-color="#0e1834"/>
+      <stop offset="100%" stop-color="#070c1c"/>
+    </linearGradient>
+    <linearGradient id="topEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#6ee7f9"/>
+      <stop offset="75%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="48%" stop-color="#6ee7f9"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="hexGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="auraCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#060b18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#060b18" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#60a5fa" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="8" y="8" width="1184" height="364" rx="24"/>
+    </clipPath>
   </defs>
-  <rect x="8" y="8" width="1184" height="344" rx="23" fill="url(#bg)" stroke="#3b5c89" stroke-opacity=".65"/>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="360" fill="url(#grid)"/>
-    <circle cx="958" cy="170" r="285" fill="url(#aura)"/>
-    <path d="M0 75H1200M0 277H1200" stroke="url(#line)" opacity=".5"/>
-    <path d="M810 35L1180 35M900 54L1180 54M830 313L1180 313" stroke="url(#line)" opacity=".45"/>
-    <circle cx="965" cy="179" r="103" fill="none" stroke="#5eead4" stroke-opacity=".28"/>
-    <circle cx="965" cy="179" r="140" fill="none" stroke="#a78bfa" stroke-opacity=".15" stroke-dasharray="4 10"/>
-    <path d="M855 184h220M965 69v220" stroke="#73e9fb" stroke-opacity=".22"/>
-    <path d="M859 110l58-40 96 15 80 74-32 105-111 30-96-82z" fill="none" stroke="#6ee7f9" stroke-opacity=".43" stroke-width="2"/>
-    <path d="M859 110l58-40 96 15 80 74-32 105-111 30-96-82z" fill="none" stroke="#67e8f9" stroke-opacity=".42" stroke-width="7" filter="url(#glow)"/>
-    <circle cx="1093" cy="159" r="4" fill="#6ee7f9"><animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="917" cy="70" r="3" fill="#c4b5fd"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
-    <circle cx="1050" cy="264" r="3" fill="#67e8f9"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
-    <path d="M20 306H1180" stroke="url(#line)" stroke-width="2"><animate attributeName="opacity" values=".35;.85;.35" dur="5s" repeatCount="indefinite"/></path>
-    <g fill="#6ee7f9" opacity=".75"><circle cx="630" cy="58" r="2"/><circle cx="717" cy="143" r="1.5"/><circle cx="756" cy="260" r="2"/><circle cx="117" cy="58" r="1.5"/></g>
+
+  <!-- Outer frame -->
+  <rect x="8" y="8" width="1184" height="364" rx="24" fill="url(#bg)" stroke="#2b4570" stroke-width="1.5"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background grid & ambient glows -->
+    <rect x="8" y="8" width="1184" height="364" fill="url(#grid)"/>
+    <circle cx="965" cy="188" r="300" fill="url(#auraCyan)"/>
+    <circle cx="190" cy="340" r="240" fill="url(#auraViolet)"/>
+
+    <!-- Subtle horizontal HUD guide lines -->
+    <path d="M0 64H1200M0 318H1200" stroke="url(#topEdge)" stroke-opacity="0.32" stroke-width="1"/>
+    <path d="M770 42H1165M860 56H1165M810 338H1165" stroke="url(#topEdge)" stroke-opacity="0.38" stroke-width="1"/>
+
+    <!-- Animated cyber orbital graphic on right -->
+    <g transform="translate(965, 190)">
+      <!-- Outer dashed ring rotating slowly -->
+      <circle r="144" fill="none" stroke="#a78bfa" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="5 11">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Mid solid arc ring counter-rotating -->
+      <circle r="112" fill="none" stroke="#6ee7f9" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="88 32 24 32">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="30s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Inner tech ring -->
+      <circle r="76" fill="none" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="1"/>
+      <!-- Crosshairs -->
+      <path d="M-130 0H130M0 -130V130" stroke="#6ee7f9" stroke-opacity="0.16" stroke-width="1"/>
+      <!-- Glowing hexagon core -->
+      <polygon points="0,-64 55,-32 55,32 0,64 -55,32 -55,-32" fill="#0d1936" fill-opacity="0.65" stroke="url(#hexGrad)" stroke-width="2.2" filter="url(#softGlow)"/>
+      <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="none" stroke="#6ee7f9" stroke-opacity="0.45" stroke-width="1.2"/>
+      <!-- Center code icon </> -->
+      <path d="M-16 -10L-28 0L-16 10M16 -10L28 0L16 10M6 -14L-6 14" fill="none" stroke="#e2f8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Pulsing orbital nodes -->
+      <circle cx="112" cy="0" r="4.5" fill="#6ee7f9">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-55" cy="-96" r="3.5" fill="#c4b5fd">
+        <animate attributeName="opacity" values="1;0.3;1" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="72" cy="86" r="3.5" fill="#34d399">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Floating ambient stars -->
+    <g fill="#6ee7f9">
+      <circle cx="618" cy="54" r="2" opacity="0.7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="712" cy="144" r="1.6" opacity="0.6"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="748" cy="284" r="2" opacity="0.7"><animate attributeName="opacity" values="0.3;1;0.3" dur="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="520" cy="306" r="1.5" opacity="0.5"/>
+      <circle cx="104" cy="48" r="1.5" opacity="0.5"/>
+    </g>
+
+    <!-- Animated scanning light beam along top border -->
+    <rect x="8" y="8" width="1184" height="3" fill="url(#topEdge)"/>
+    <rect x="-260" y="369" width="260" height="3" fill="url(#topEdge)" opacity="0.85">
+      <animate attributeName="x" values="-260;1200" dur="7s" repeatCount="indefinite"/>
+    </rect>
   </g>
-  <text x="70" y="92" fill="#6ee7f9" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="5">HELLO, I'M</text>
-  <text x="65" y="194" fill="url(#name)" font-family="Segoe UI,Arial,sans-serif" font-size="93" font-weight="800" letter-spacing="-4">GAMITHA</text>
-  <text x="70" y="238" fill="#cad9f7" font-family="Segoe UI,Arial,sans-serif" font-size="21" letter-spacing="1">DEVELOPER · WEB EXPERIENCES · PRACTICAL TOOLS</text>
-  <rect x="70" y="269" width="194" height="2" fill="#6ee7f9"/>
-  <text x="70" y="299" fill="#8ea8c9" font-family="Consolas,monospace" font-size="14" letter-spacing="2">github.com/Mr-Gamiya</text>
+
+  <!-- Status Pill -->
+  <rect x="68" y="42" width="236" height="30" rx="15" fill="#101e3d" stroke="#2c4a78" stroke-width="1"/>
+  <circle cx="86" cy="57" r="4.5" fill="#34d399">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="100" y="61" fill="#cbd5e1" font-family="Consolas,ui-monospace,monospace" font-size="12" font-weight="600" letter-spacing="1.2">SAVIOR STACK · SRI LANKA</text>
+
+  <!-- Main Hero Typography -->
+  <text x="68" y="114" fill="#6ee7f9" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="5">HELLO, I'M</text>
+  <text x="64" y="214" fill="url(#nameGrad)" font-family="Segoe UI,Arial,sans-serif" font-size="96" font-weight="800" letter-spacing="-3" filter="url(#softGlow)">GAMITHA</text>
+  <text x="68" y="258" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" letter-spacing="1.2">WEB EXPERIENCES · SYSTEMS &amp; AUTOMATION · BOTS</text>
+
+  <!-- Accent divider -->
+  <rect x="68" y="282" width="210" height="3" rx="1.5" fill="url(#hexGrad)"/>
+
+  <!-- Handle & mini tags -->
+  <text x="68" y="315" fill="#94a3b8" font-family="Consolas,ui-monospace,monospace" font-size="14" letter-spacing="1.5">github.com/Mr-Gamiya</text>
+  <rect x="290" y="297" width="96" height="24" rx="6" fill="#111f3f" stroke="#28436e"/>
+  <text x="338" y="313" text-anchor="middle" fill="#6ee7f9" font-family="Consolas,ui-monospace,monospace" font-size="11" font-weight="700">JS / FIREBASE</text>
+  <rect x="396" y="297" width="106" height="24" rx="6" fill="#111f3f" stroke="#28436e"/>
+  <text x="449" y="313" text-anchor="middle" fill="#a78bfa" font-family="Consolas,ui-monospace,monospace" font-size="11" font-weight="700">PS / RUST / PY</text>
 </svg>

@@ -1,26 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="470" height="243" viewBox="0 0 470 243" role="img" aria-label="Languages in public original repositories">
-<defs><linearGradient id="edge"><stop stop-color="#6ee7f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
-<rect x="2" y="2" width="466" height="239" rx="18" fill="#0b1228" stroke="#365675"/>
-<path d="M20 2H450" stroke="url(#edge)" stroke-width="3"/>
-<text x="28" y="39" fill="#6ee7f9" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">LANGUAGES / PUBLIC SOURCE</text>
-<text x="28" y="72" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">PowerShell</text>
-<text x="428" y="72" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="500">52%</text>
-<rect x="156" y="60" width="252" height="9" rx="4" fill="#253857"/>
-<rect x="156" y="60" width="132" height="9" rx="4" fill="#6ee7f9"/>
-<text x="28" y="103" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Rust</text>
-<text x="428" y="103" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="500">33%</text>
-<rect x="156" y="91" width="252" height="9" rx="4" fill="#253857"/>
-<rect x="156" y="91" width="84" height="9" rx="4" fill="#a78bfa"/>
-<text x="28" y="134" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">JavaScript</text>
-<text x="428" y="134" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="500">8%</text>
-<rect x="156" y="122" width="252" height="9" rx="4" fill="#253857"/>
-<rect x="156" y="122" width="20" height="9" rx="4" fill="#60a5fa"/>
-<text x="28" y="165" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">CSS</text>
-<text x="428" y="165" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="500">3%</text>
-<rect x="156" y="153" width="252" height="9" rx="4" fill="#253857"/>
-<rect x="156" y="153" width="9" height="9" rx="4" fill="#c084fc"/>
-<text x="28" y="196" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">Python</text>
-<text x="428" y="196" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="500">3%</text>
-<rect x="156" y="184" width="252" height="9" rx="4" fill="#253857"/>
-<rect x="156" y="184" width="7" height="9" rx="4" fill="#34d399"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="886" height="224" viewBox="0 0 886 224" role="img" aria-label="Languages in public original repositories">
+<defs>
+  <linearGradient id="bg-lang" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#060b18"/>
+    <stop offset="100%" stop-color="#0d1730"/>
+  </linearGradient>
+  <linearGradient id="edge-lang" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#6ee7f9"/>
+    <stop offset="50%" stop-color="#60a5fa"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+</defs>
+<rect x="2" y="2" width="882" height="220" rx="18" fill="url(#bg-lang)" stroke="#2c4975" stroke-width="1.5"/>
+<path d="M22 2H864" stroke="url(#edge-lang)" stroke-width="3" stroke-linecap="round"/>
+<text x="28" y="38" fill="#6ee7f9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">LANGUAGES / PUBLIC ORIGINAL REPOS</text>
+<rect x="742" y="21" width="116" height="24" rx="12" fill="#0f1c38" stroke="#243d68"/>
+<text x="800" y="37" fill="#a78bfa" font-family="Consolas,ui-monospace,monospace" font-size="10.5" font-weight="700" text-anchor="middle">8 LANGUAGES</text>
+<clipPath id="lang-bar-clip"><rect x="28" y="56" width="830" height="12" rx="6"/></clipPath>
+<rect x="28" y="56" width="830" height="12" rx="6" fill="#17284a"/>
+<g clip-path="url(#lang-bar-clip)"><rect x="28.0" y="56" width="423.5" height="12" fill="#38bdf8"/><rect x="451.5" y="56" width="267.8" height="12" fill="#fb923c"/><rect x="719.3" y="56" width="63.9" height="12" fill="#facc15"/><rect x="783.2" y="56" width="27.9" height="12" fill="#a78bfa"/><rect x="811.1" y="56" width="23.6" height="12" fill="#34d399"/><rect x="834.7" y="56" width="23.3" height="12" fill="#f472b6"/></g>
+<rect x="28" y="88" width="405" height="32" rx="9" fill="#0f1c38" stroke="#1c3157"/>
+<circle cx="46" cy="104" r="5" fill="#38bdf8"/>
+<text x="60" y="108" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="13" font-weight="600">PowerShell</text>
+<rect x="168" y="100" width="210" height="8" rx="4" fill="#1a2c4f"/>
+<rect x="168" y="100" width="107" height="8" rx="4" fill="#38bdf8"/>
+<text x="420" y="108" fill="#8fa7c9" font-family="Consolas,ui-monospace,monospace" font-size="12" font-weight="600" text-anchor="end">51%</text>
+<rect x="453" y="88" width="405" height="32" rx="9" fill="#0f1c38" stroke="#1c3157"/>
+<circle cx="471" cy="104" r="5" fill="#fb923c"/>
+<text x="485" y="108" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="13" font-weight="600">Rust</text>
+<rect x="593" y="100" width="210" height="8" rx="4" fill="#1a2c4f"/>
+<rect x="593" y="100" width="68" height="8" rx="4" fill="#fb923c"/>
+<text x="845" y="108" fill="#8fa7c9" font-family="Consolas,ui-monospace,monospace" font-size="12" font-weight="600" text-anchor="end">32%</text>
+<rect x="28" y="128" width="405" height="32" rx="9" fill="#0f1c38" stroke="#1c3157"/>
+<circle cx="46" cy="144" r="5" fill="#facc15"/>
+<text x="60" y="148" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="13" font-weight="600">JavaScript</text>
+<rect x="168" y="140" width="210" height="8" rx="4" fill="#1a2c4f"/>
+<rect x="168" y="140" width="16" height="8" rx="4" fill="#facc15"/>
+<text x="420" y="148" fill="#8fa7c9" font-family="Consolas,ui-monospace,monospace" font-size="12" font-weight="600" text-anchor="end">7.7%</text>
+<rect x="453" y="128" width="405" height="32" rx="9" fill="#0f1c38" stroke="#1c3157"/>
+<circle cx="471" cy="144" r="5" fill="#a78bfa"/>
+<text x="485" y="148" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="13" font-weight="600">CSS</text>
+<rect x="593" y="140" width="210" height="8" rx="4" fill="#1a2c4f"/>
+<rect x="593" y="140" width="7" height="8" rx="4" fill="#a78bfa"/>
+<text x="845" y="148" fill="#8fa7c9" font-family="Consolas,ui-monospace,monospace" font-size="12" font-weight="600" text-anchor="end">3.4%</text>
+<rect x="28" y="168" width="405" height="32" rx="9" fill="#0f1c38" stroke="#1c3157"/>
+<circle cx="46" cy="184" r="5" fill="#34d399"/>
+<text x="60" y="188" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="13" font-weight="600">Python</text>
+<rect x="168" y="180" width="210" height="8" rx="4" fill="#1a2c4f"/>
+<rect x="168" y="180" width="6" height="8" rx="4" fill="#34d399"/>
+<text x="420" y="188" fill="#8fa7c9" font-family="Consolas,ui-monospace,monospace" font-size="12" font-weight="600" text-anchor="end">2.8%</text>
+<rect x="453" y="168" width="405" height="32" rx="9" fill="#0f1c38" stroke="#1c3157"/>
+<circle cx="471" cy="184" r="5" fill="#f472b6"/>
+<text x="485" y="188" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="13" font-weight="600">C++</text>
+<rect x="593" y="180" width="210" height="8" rx="4" fill="#1a2c4f"/>
+<rect x="593" y="180" width="6" height="8" rx="4" fill="#f472b6"/>
+<text x="845" y="188" fill="#8fa7c9" font-family="Consolas,ui-monospace,monospace" font-size="12" font-weight="600" text-anchor="end">2.8%</text>
 </svg>

@@ -1,18 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="267" viewBox="0 0 400 267" role="img" aria-label="Live GitHub milestone cards, mobile layout">
-<defs><linearGradient id="edge"><stop stop-color="#6ee7f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
-<rect x="2" y="2" width="396" height="263" rx="18" fill="#0b1228" stroke="#365675"/>
-<path d="M20 2H380" stroke="url(#edge)" stroke-width="3"/>
-<text x="20" y="36" fill="#6ee7f9" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">MILESTONES / GITHUB DATA</text>
-<rect x="20" y="50" width="175" height="93" rx="10" fill="#111c35" stroke="#253e5f"/>
-<text x="34" y="89" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="800">5</text>
-<text x="34" y="120" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700">REPOSITORIES</text>
-<rect x="205" y="50" width="175" height="93" rx="10" fill="#111c35" stroke="#253e5f"/>
-<text x="219" y="89" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="800">1</text>
-<text x="219" y="120" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700">STARS</text>
-<rect x="20" y="153" width="175" height="93" rx="10" fill="#111c35" stroke="#253e5f"/>
-<text x="34" y="192" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="800">4</text>
-<text x="34" y="223" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700">FOLLOWERS</text>
-<rect x="205" y="153" width="175" height="93" rx="10" fill="#111c35" stroke="#253e5f"/>
-<text x="219" y="192" fill="#dbeafe" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="800">40</text>
-<text x="219" y="223" fill="#91a8c8" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700">CONTRIBUTIONS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="266" viewBox="0 0 400 266" role="img" aria-label="GitHub milestone cards (mobile)">
+<defs>
+  <linearGradient id="bg-trpm" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#060b18"/>
+    <stop offset="100%" stop-color="#0d1730"/>
+  </linearGradient>
+  <linearGradient id="edge-trpm" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#6ee7f9"/>
+    <stop offset="50%" stop-color="#60a5fa"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+</defs>
+<rect x="2" y="2" width="396" height="262" rx="18" fill="url(#bg-trpm)" stroke="#2c4975" stroke-width="1.5"/>
+<path d="M22 2H378" stroke="url(#edge-trpm)" stroke-width="3" stroke-linecap="round"/>
+<text x="20" y="36" fill="#6ee7f9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">MILESTONES / PUBLIC DATA</text>
+<rect x="20" y="52" width="175" height="90" rx="12" fill="#0f1c38" stroke="#243d68"/>
+<rect x="34" y="52" width="40" height="3" rx="1.5" fill="#6ee7f9"/>
+<text x="34" y="94" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="22" font-weight="800">4 Repos</text>
+<text x="34" y="120" fill="#6ee7f9" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">BUILDER</text>
+<rect x="205" y="52" width="175" height="90" rx="12" fill="#0f1c38" stroke="#243d68"/>
+<rect x="219" y="52" width="40" height="3" rx="1.5" fill="#a78bfa"/>
+<text x="219" y="94" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="22" font-weight="800">8 Langs</text>
+<text x="219" y="120" fill="#a78bfa" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">POLYGLOT</text>
+<rect x="20" y="154" width="175" height="90" rx="12" fill="#0f1c38" stroke="#243d68"/>
+<rect x="34" y="154" width="40" height="3" rx="1.5" fill="#34d399"/>
+<text x="34" y="196" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="22" font-weight="800">6 Days</text>
+<text x="34" y="222" fill="#34d399" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">ACTIVE DAYS</text>
+<rect x="205" y="154" width="175" height="90" rx="12" fill="#0f1c38" stroke="#243d68"/>
+<rect x="219" y="154" width="40" height="3" rx="1.5" fill="#fbbf24"/>
+<text x="219" y="196" fill="#e2eeff" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="22" font-weight="800">5 Reach</text>
+<text x="219" y="222" fill="#fbbf24" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">COMMUNITY</text>
 </svg>
