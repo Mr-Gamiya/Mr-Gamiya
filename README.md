@@ -36,6 +36,10 @@
 
 <br /><br />
 
+<img src="assets/generated/momentum.svg" alt="30-day activity wave and weekly coding rhythm for Mr-Gamiya" width="100%" />
+
+<br /><br />
+
 <img src="https://streak-stats.demolab.com?user=Mr-Gamiya&amp;hide_border=false&amp;border=60A5FA&amp;border_radius=20&amp;background=08142B&amp;ring=38BDF8&amp;fire=E0F2FE&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=BAE6FD&amp;sideLabels=BFDBFE&amp;dates=93C5FD&amp;stroke=1E3A6D" alt="Live GitHub contribution streak for Mr-Gamiya" />
 
 </div>

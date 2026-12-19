@@ -315,8 +315,11 @@ function computeActivityMetrics(collection) {
   let longest = 0;
   let run = 0;
   let peakDay = 0;
+  const dayOfWeekTotals = [0, 0, 0, 0, 0, 0, 0]; // Sun..Sat
   for (const ds of sortedDates) {
     const c = counts.get(ds) || 0;
+    const dow = new Date(`${ds}T00:00:00Z`).getUTCDay();
+    dayOfWeekTotals[dow] += c;
     if (c > peakDay) peakDay = c;
     if (c > 0) {
       activeDays += 1;
@@ -325,6 +328,19 @@ function computeActivityMetrics(collection) {
     } else {
       run = 0;
     }
+  }
+
+  const last30 = [];
+  const todayUtc = new Date();
+  const baseUtc = new Date(
+    Date.UTC(todayUtc.getUTCFullYear(), todayUtc.getUTCMonth(), todayUtc.getUTCDate()),
+  );
+  const isoFmt = (d) => d.toISOString().slice(0, 10);
+  for (let i = 29; i >= 0; i -= 1) {
+    const d = new Date(baseUtc);
+    d.setUTCDate(baseUtc.getUTCDate() - i);
+    const key = isoFmt(d);
+    last30.push({ date: key, count: counts.get(key) || 0 });
   }
 
   const now = new Date();
@@ -358,6 +374,8 @@ function computeActivityMetrics(collection) {
     currentStreak: current,
     longestStreak: longest,
     peakDay,
+    last30,
+    dayOfWeekTotals,
   };
 }
 
@@ -614,6 +632,160 @@ ${langRows.join("\n")}
 </svg>`;
 }
 
+function smoothSparklinePath(points) {
+  if (points.length < 2) return "";
+  let d = `M ${points[0].x.toFixed(1)} ${points[0].y.toFixed(1)}`;
+  for (let i = 0; i < points.length - 1; i += 1) {
+    const p0 = points[i];
+    const p1 = points[i + 1];
+    const cx = ((p0.x + p1.x) / 2).toFixed(1);
+    d += ` C ${cx} ${p0.y.toFixed(1)}, ${cx} ${p1.y.toFixed(1)}, ${p1.x.toFixed(1)} ${p1.y.toFixed(1)}`;
+  }
+  return d;
+}
+
+function renderMomentum(metrics, hasPrivateAccess) {
+  const series = metrics.last30 || [];
+  const total30 = series.reduce((sum, d) => sum + d.count, 0);
+  const max30 = Math.max(1, ...series.map((d) => d.count));
+
+  // Sparkline geometry inside left Liquid Glass card (x: 46..556, y: 74..152)
+  const x0 = 46;
+  const x1 = 556;
+  const yTop = 76;
+  const yBot = 152;
+  const stepX = series.length > 1 ? (x1 - x0) / (series.length - 1) : 1;
+
+  const pts = series.map((item, idx) => {
+    const x = x0 + idx * stepX;
+    const norm = item.count / max30;
+    const y = yBot - norm * (yBot - yTop);
+    return { x, y, count: item.count, date: item.date };
+  });
+
+  const linePath = smoothSparklinePath(pts);
+  const areaPath = pts.length
+    ? `${linePath} L ${pts[pts.length - 1].x.toFixed(1)} ${yBot} L ${pts[0].x.toFixed(1)} ${yBot} Z`
+    : "";
+
+  let peakPt = pts[pts.length - 1] || { x: x1, y: yBot, count: 0 };
+  for (const p of pts) {
+    if (p.count >= peakPt.count && p.count > 0) peakPt = p;
+  }
+  const latestPt = pts[pts.length - 1] || { x: x1, y: yBot, count: 0 };
+
+  // Weekly rhythm bars inside right Liquid Glass card (Sun..Sat)
+  const dayNames = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  const fullDayNames = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  const dow = metrics.dayOfWeekTotals || [0, 0, 0, 0, 0, 0, 0];
+  const maxDow = Math.max(1, ...dow);
+  const bestDowIdx = dow.indexOf(Math.max(...dow));
+  const bestDayLabel = fullDayNames[bestDowIdx];
+
+  const barSvg = [];
+  dow.forEach((val, idx) => {
+    const bx = 612 + idx * 36;
+    const maxH = 66;
+    const bh = Math.max(8, Math.round((val / maxDow) * maxH));
+    const by = 148 - bh;
+    const isPeak = idx === bestDowIdx && val > 0;
+    const fill = isPeak ? "url(#waveStroke-mo)" : "#ffffff";
+    const fillOp = isPeak ? "0.95" : "0.28";
+    barSvg.push(
+      `<rect x="${bx}" y="${148 - maxH}" width="18" height="${maxH}" rx="9" fill="#ffffff" fill-opacity="0.08"/>`,
+      `<rect x="${bx}" y="${by}" width="18" height="${bh}" rx="9" fill="${fill}" fill-opacity="${fillOp}"/>`,
+      label(bx + 9, 168, dayNames[idx], {
+        size: 9.8,
+        color: isPeak ? WHITE : FROST_MUTED,
+        opacity: isPeak ? 1 : 0.72,
+        weight: isPeak ? 700 : 500,
+        anchor: "middle",
+      }),
+    );
+  });
+
+  const startDate = series[0]?.date ? series[0].date.slice(5) : "30d ago";
+  const midDate = series[15]?.date ? series[15].date.slice(5) : "15d ago";
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="212" viewBox="0 0 900 212" role="img" aria-label="30-Day Activity Wave and Weekly Rhythm for Mr-Gamiya">
+${liquidDefs("mo")}
+<defs>
+  <linearGradient id="waveStroke-mo" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#38bdf8"/>
+    <stop offset="50%" stop-color="#e0f2fe"/>
+    <stop offset="100%" stop-color="#818cf8"/>
+  </linearGradient>
+  <linearGradient id="waveFill-mo" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+    <stop offset="70%" stop-color="#6366f1" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<clipPath id="outer-mo"><rect x="4" y="4" width="892" height="204" rx="28"/></clipPath>
+<clipPath id="left-mo"><rect x="24" y="22" width="554" height="168" rx="22"/></clipPath>
+<clipPath id="right-mo"><rect x="594" y="22" width="282" height="168" rx="22"/></clipPath>
+
+<!-- Refractive Liquid Backdrop -->
+<rect x="4" y="4" width="892" height="204" rx="28" fill="url(#tahoe-mo)" stroke="url(#rim-mo)" stroke-opacity="0.54" stroke-width="1.4"/>
+<g clip-path="url(#outer-mo)">
+  <circle cx="220" cy="120" r="240" fill="url(#orb2-mo)">
+    <animate attributeName="cx" values="180;340;180" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </circle>
+  <circle cx="740" cy="90" r="210" fill="url(#orb3-mo)">
+    <animate attributeName="cx" values="760;620;760" dur="15s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </circle>
+</g>
+
+<!-- LEFT LIQUID GLASS CARD: 30-Day Activity Sparkline Wave -->
+<g filter="url(#shadow-mo)">
+  <rect x="24" y="22" width="554" height="168" rx="22" fill="url(#glass-mo)" stroke="url(#rim-mo)" stroke-width="1.3"/>
+</g>
+<g clip-path="url(#left-mo)">
+  <ellipse cx="301" cy="12" rx="320" ry="50" fill="url(#dome-mo)"/>
+  <rect x="-180" y="18" width="140" height="180" fill="url(#sweep-mo)" transform="skewX(-20)">
+    <animate attributeName="x" values="-180;740" dur="8.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+${label(44, 49, "30-Day Activity Wave", { size: 13.5, color: WHITE, weight: 700 })}
+<rect x="436" y="31" width="124" height="25" rx="12.5" fill="url(#pill-mo)" stroke="url(#pillrim-mo)" stroke-width="0.9"/>
+${label(498, 47.5, `${total30} in 30d`, { size: 10.8, color: WHITE, weight: 600, anchor: "middle" })}
+
+<!-- Subtle Frosted Horizontal Guides -->
+<path d="M46 76H556M46 114H556M46 152H556" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="3 5"/>
+
+<!-- Glowing Liquid Wave Area & Stroke -->
+<path d="${areaPath}" fill="url(#waveFill-mo)"/>
+<path d="${linePath}" fill="none" stroke="url(#waveStroke-mo)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Peak & Live Latest Beacon Dots -->
+${peakPt.count > 0 ? `<circle cx="${peakPt.x.toFixed(1)}" cy="${peakPt.y.toFixed(1)}" r="4.5" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2"/>` : ""}
+<circle cx="${latestPt.x.toFixed(1)}" cy="${latestPt.y.toFixed(1)}" r="4" fill="none" stroke="#34d399" stroke-width="1.5">
+  <animate attributeName="r" values="4;10;4" dur="2.6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.85;0;0.85" dur="2.6s" repeatCount="indefinite"/>
+</circle>
+<circle cx="${latestPt.x.toFixed(1)}" cy="${latestPt.y.toFixed(1)}" r="3.6" fill="#34d399"/>
+
+<!-- Date Axis -->
+${label(46, 174, startDate, { size: 10, color: ICE, opacity: 0.7, weight: 600, mono: true })}
+${label(301, 174, midDate, { size: 10, color: ICE, opacity: 0.7, weight: 600, anchor: "middle", mono: true })}
+${label(556, 174, hasPrivateAccess ? "Today · Public + Private" : "Today", { size: 10, color: ICE, opacity: 0.85, weight: 600, anchor: "end", mono: true })}
+
+<!-- RIGHT LIQUID GLASS CARD: Weekly Rhythm -->
+<g filter="url(#shadow-mo)">
+  <rect x="594" y="22" width="282" height="168" rx="22" fill="url(#glass-mo)" stroke="url(#rim-mo)" stroke-width="1.3"/>
+</g>
+<g clip-path="url(#right-mo)">
+  <ellipse cx="735" cy="12" rx="180" ry="48" fill="url(#dome-mo)"/>
+  <rect x="440" y="18" width="120" height="180" fill="url(#sweep-mo)" transform="skewX(-20)">
+    <animate attributeName="x" values="440;1020" dur="8.5s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+${label(612, 49, "Weekly Rhythm", { size: 13.5, color: WHITE, weight: 700 })}
+${label(858, 49, `Peak: ${bestDayLabel}`, { size: 10.5, color: ICE, opacity: 0.88, weight: 600, anchor: "end" })}
+${barSvg.join("\n")}
+</svg>`;
+}
+
 function selectPublicFeatured(repos) {
   const preferredOrder = ["school", "MC-Cheat-detector", "Aurora-MD-V1"];
   // Strictly PUBLIC, non-fork, non-profile repos ONLY — private repo details NEVER shown.
@@ -775,11 +947,12 @@ async function main() {
   const featured = selectPublicFeatured(repos);
 
   save("bento-dashboard.svg", renderBentoDashboard(user, summary, totals, metrics));
+  save("momentum.svg", renderMomentum(metrics, summary.hasPrivateAccess));
   save("showcase.svg", renderShowcase(featured, summary.privateTotal));
   syncReadmeTechIcons(totals);
 
   console.log(
-    `Generated Apple Liquid Glass SVGs (${featured.length} public featured, ${summary.privateTotal} private counted anonymously, ${Object.keys(totals).length} langs, ${metrics.total} contributions, ${metrics.commits} commits)`,
+    `Generated 3 Apple Liquid Glass SVGs (${featured.length} public featured, ${summary.privateTotal} private counted anonymously, ${Object.keys(totals).length} langs, ${metrics.total} contributions, ${metrics.commits} commits)`,
   );
 }
 
