@@ -1,21 +1,22 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Gamitha — Apple Liquid Glass Developer Portfolio" width="100%" />
+<img src="assets/hero.svg" alt="Gamitha — Savior Stack · Apple Liquid Glass Portfolio" width="100%" />
 
 <br /><br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&amp;weight=600&amp;size=21&amp;duration=2800&amp;pause=850&amp;color=BAE6FD&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Full-Stack+TypeScript+%26+JavaScript+Developer;Python+Automation+%C2%B7+Rust+%26+PowerShell+Utilities;Designing+Clean+Web+Apps%2C+Bots+%26+Private+Builds" alt="Animated developer intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&amp;weight=600&amp;size=21&amp;duration=2800&amp;pause=850&amp;color=BAE6FD&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Full-Stack+TypeScript+%26+JavaScript+Developer;Founder+%40+Savior+Stack+%C2%B7+Built+to+Save+Your+Business;Python+Automation+%C2%B7+Rust+%26+PowerShell+Utilities" alt="Animated developer intro" />
 
 <br />
 
+<a href="https://wa.me/94722969393"><img src="https://img.shields.io/badge/WhatsApp%20Business-0d1d3f?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=25D366" alt="WhatsApp Business +94 72 296 9393" /></a>
+<a href="https://discord.gg/r7GrU4KBEB"><img src="https://img.shields.io/badge/Discord%20Server-0d1d3f?style=for-the-badge&amp;logo=discord&amp;logoColor=818CF8" alt="Join Savior Stack Discord Server" /></a>
 <a href="https://github.com/Mr-Gamiya?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0d1d3f?style=for-the-badge&amp;logo=github&amp;logoColor=E0F2FE" alt="Repositories" /></a>
-<img src="https://img.shields.io/badge/Savior%20Stack-0d1d3f?style=for-the-badge&amp;logo=stacks&amp;logoColor=38BDF8" alt="Savior Stack" />
-<img src="https://img.shields.io/badge/Sri%20Lanka-0d1d3f?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=34D399" alt="Sri Lanka" />
 <img src="https://komarev.com/ghpvc/?username=Mr-Gamiya&amp;label=VIEWS&amp;color=0284c7&amp;style=for-the-badge" alt="Profile Views" />
 
 <br /><br />
 
 <sub>
+<a href="#savior-stack">SAVIOR STACK</a> &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="#dashboard">DASHBOARD</a> &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="#tech-stack">TECH STACK</a> &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="#3d-graph">3D GRAPH</a> &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -23,6 +24,21 @@
 <a href="#projects">PROJECTS</a> &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="#connect">CONNECT</a>
 </sub>
+
+</div>
+
+---
+
+<h2 id="savior-stack">Savior Stack</h2>
+
+<div align="center">
+
+<a href="https://discord.gg/r7GrU4KBEB"><img src="assets/company.svg" alt="Savior Stack — Built to Save Your Business · WhatsApp Business +94 72 296 9393 · Discord Server" width="100%" /></a>
+
+<br /><br />
+
+<a href="https://wa.me/94722969393"><img src="https://img.shields.io/badge/WhatsApp%20Business-%2B94%2072%20296%209393-0d1d3f?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=25D366" alt="WhatsApp Business +94 72 296 9393" /></a>
+<a href="https://discord.gg/r7GrU4KBEB"><img src="https://img.shields.io/badge/Join%20Discord-Savior%20Stack-0d1d3f?style=for-the-badge&amp;logo=discord&amp;logoColor=818CF8" alt="Join Discord Server" /></a>
 
 </div>
 
@@ -56,7 +72,7 @@
 
 <br />
 
-<sub>Auto-synced daily from all owned repositories (public + private) · zero private repo details exposed</sub>
+<sub>Auto-synced every 4 hours from all owned repositories (public + private) · zero private repo details exposed</sub>
 
 </div>
 
@@ -102,9 +118,10 @@
 
 <div align="center">
 
+<a href="https://wa.me/94722969393"><img src="https://img.shields.io/badge/WhatsApp%20Business-0722969393-0d1d3f?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=25D366" alt="WhatsApp Business" /></a>
+<a href="https://discord.gg/r7GrU4KBEB"><img src="https://img.shields.io/badge/Discord-Join%20Server-0d1d3f?style=for-the-badge&amp;logo=discord&amp;logoColor=818CF8" alt="Discord Server" /></a>
 <a href="https://github.com/Mr-Gamiya"><img src="https://img.shields.io/badge/GitHub-Mr--Gamiya-0d1d3f?style=for-the-badge&amp;logo=github&amp;logoColor=E0F2FE" alt="GitHub Profile" /></a>
 <a href="https://github.com/Mr-Gamiya?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-0d1d3f?style=for-the-badge&amp;logo=git&amp;logoColor=38BDF8" alt="All Repositories" /></a>
-<a href="https://github.com/Mr-Gamiya?tab=stars"><img src="https://img.shields.io/badge/Starred-Collection-0d1d3f?style=for-the-badge&amp;logo=sparkpost&amp;logoColor=34D399" alt="Starred Repositories" /></a>
 
 <br /><br />
 
