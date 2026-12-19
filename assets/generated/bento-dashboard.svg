@@ -99,12 +99,12 @@
 </circle>
 <circle cx="402" cy="47" r="3.6" fill="#34d399"/>
 <text x="414" y="51" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600">Public + Private</text>
-<text x="42" y="100" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="42" font-weight="800">607</text>
+<text x="42" y="100" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="42" font-weight="800">609</text>
 <text x="134" y="85" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="13.5" font-weight="600">past-year contributions</text>
-<text x="134" y="104" fill="#bae6fd" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11.2" font-weight="500" fill-opacity="0.85">50 active days · peak 104/day</text>
+<text x="134" y="104" fill="#bae6fd" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="11.2" font-weight="500" fill-opacity="0.85">51 active days · peak 104/day</text>
 <rect x="42" y="118" width="114" height="64" rx="16" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="1"/>
 <g transform="translate(130,128)"><circle cx="9" cy="9" r="3" fill="none" stroke="#38bdf8" stroke-width="1.7"/><path d="M2 9h4M12 9h4" stroke="#38bdf8" stroke-width="1.7" stroke-linecap="round"/></g>
-<text x="56" y="150" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">573</text>
+<text x="56" y="150" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">575</text>
 <text x="56" y="169" fill="#bfdbfe" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" fill-opacity="0.82">Commits</text>
 <rect x="166" y="118" width="114" height="64" rx="16" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="1"/>
 <g transform="translate(254,128)"><circle cx="5" cy="4.5" r="2" fill="none" stroke="#818cf8" stroke-width="1.6"/><circle cx="5" cy="13.5" r="2" fill="none" stroke="#818cf8" stroke-width="1.6"/><circle cx="13" cy="13.5" r="2" fill="none" stroke="#818cf8" stroke-width="1.6"/><path d="M5 6.5v5M13 11.5V7.5a3 3 0 0 0-3-3H9" fill="none" stroke="#818cf8" stroke-width="1.6" stroke-linecap="round"/></g>
@@ -163,14 +163,14 @@
 <!-- Crystal Glass Donut Ring with Orbiting Specular Halo -->
 <circle cx="132" cy="320" r="54" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" stroke-width="14"/>
 <g transform="rotate(-90 132 320)">
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#38bdf8" stroke-width="14" stroke-dasharray="117.78 221.51" stroke-dashoffset="0.00" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#fde047" stroke-width="14" stroke-dasharray="76.12 263.18" stroke-dashoffset="-121.18" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#34d399" stroke-width="14" stroke-dasharray="72.55 266.75" stroke-dashoffset="-200.69" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#fb7185" stroke-width="14" stroke-dasharray="20.72 318.57" stroke-dashoffset="-276.64" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#a78bfa" stroke-width="14" stroke-dasharray="12.65 326.64" stroke-dashoffset="-300.76" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#67e8f9" stroke-width="14" stroke-dasharray="6.24 333.05" stroke-dashoffset="-316.81" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#f59e0b" stroke-width="14" stroke-dasharray="3.42 335.87" stroke-dashoffset="-326.45" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#fb923c" stroke-width="14" stroke-dasharray="2.62 336.67" stroke-dashoffset="-333.27" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#38bdf8" stroke-width="14" stroke-dasharray="120.01 219.28" stroke-dashoffset="0.00" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#fde047" stroke-width="14" stroke-dasharray="76.62 262.67" stroke-dashoffset="-123.41" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#34d399" stroke-width="14" stroke-dasharray="70.87 268.42" stroke-dashoffset="-203.43" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#fb7185" stroke-width="14" stroke-dasharray="20.31 318.98" stroke-dashoffset="-277.70" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#a78bfa" stroke-width="14" stroke-dasharray="12.38 326.91" stroke-dashoffset="-301.41" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#67e8f9" stroke-width="14" stroke-dasharray="6.08 333.21" stroke-dashoffset="-317.19" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#f59e0b" stroke-width="14" stroke-dasharray="3.31 335.98" stroke-dashoffset="-326.66" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#fb923c" stroke-width="14" stroke-dasharray="2.52 336.77" stroke-dashoffset="-333.37" stroke-linecap="butt"/>
 </g>
 <circle cx="132" cy="320" r="63" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="48 340" stroke-linecap="round">
   <animateTransform attributeName="transform" type="rotate" from="0 132 320" to="360 132 320" dur="10s" repeatCount="indefinite"/>
@@ -184,26 +184,26 @@
 <circle cx="264" cy="274" r="4.5" fill="#38bdf8"/>
 <text x="277" y="278" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">TypeScript</text>
 <rect x="362" y="270.5" width="124" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.14"/>
-<rect x="362" y="270.5" width="44" height="7" rx="3.5" fill="#38bdf8"/>
+<rect x="362" y="270.5" width="45" height="7" rx="3.5" fill="#38bdf8"/>
 <text x="528" y="278" fill="#e0f2fe" font-family="Consolas,ui-monospace,monospace" font-size="11.2" font-weight="600" text-anchor="end" fill-opacity="0.85">36%</text>
 <rect x="556" y="260" width="292" height="28" rx="14" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="0.9"/>
 <circle cx="572" cy="274" r="4.5" fill="#fde047"/>
 <text x="585" y="278" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">JavaScript</text>
 <rect x="670" y="270.5" width="124" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.14"/>
 <rect x="670" y="270.5" width="29" height="7" rx="3.5" fill="#fde047"/>
-<text x="836" y="278" fill="#e0f2fe" font-family="Consolas,ui-monospace,monospace" font-size="11.2" font-weight="600" text-anchor="end" fill-opacity="0.85">23%</text>
+<text x="836" y="278" fill="#e0f2fe" font-family="Consolas,ui-monospace,monospace" font-size="11.2" font-weight="600" text-anchor="end" fill-opacity="0.85">24%</text>
 <rect x="248" y="295" width="292" height="28" rx="14" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="0.9"/>
 <circle cx="264" cy="309" r="4.5" fill="#34d399"/>
 <text x="277" y="313" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">Python</text>
 <rect x="362" y="305.5" width="124" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.14"/>
-<rect x="362" y="305.5" width="28" height="7" rx="3.5" fill="#34d399"/>
+<rect x="362" y="305.5" width="27" height="7" rx="3.5" fill="#34d399"/>
 <text x="528" y="313" fill="#e0f2fe" font-family="Consolas,ui-monospace,monospace" font-size="11.2" font-weight="600" text-anchor="end" fill-opacity="0.85">22%</text>
 <rect x="556" y="295" width="292" height="28" rx="14" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="0.9"/>
 <circle cx="572" cy="309" r="4.5" fill="#fb7185"/>
 <text x="585" y="313" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">HTML</text>
 <rect x="670" y="305.5" width="124" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.14"/>
 <rect x="670" y="305.5" width="9" height="7" rx="3.5" fill="#fb7185"/>
-<text x="836" y="313" fill="#e0f2fe" font-family="Consolas,ui-monospace,monospace" font-size="11.2" font-weight="600" text-anchor="end" fill-opacity="0.85">7.1%</text>
+<text x="836" y="313" fill="#e0f2fe" font-family="Consolas,ui-monospace,monospace" font-size="11.2" font-weight="600" text-anchor="end" fill-opacity="0.85">7.0%</text>
 <rect x="248" y="330" width="292" height="28" rx="14" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="0.9"/>
 <circle cx="264" cy="344" r="4.5" fill="#a78bfa"/>
 <text x="277" y="348" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">CSS</text>
@@ -227,5 +227,5 @@
 <text x="585" y="383" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">Rust</text>
 <rect x="670" y="375.5" width="124" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.14"/>
 <rect x="670" y="375.5" width="6" height="7" rx="3.5" fill="#fb923c"/>
-<text x="836" y="383" fill="#e0f2fe" font-family="Consolas,ui-monospace,monospace" font-size="11.2" font-weight="600" text-anchor="end" fill-opacity="0.85">1.8%</text>
+<text x="836" y="383" fill="#e0f2fe" font-family="Consolas,ui-monospace,monospace" font-size="11.2" font-weight="600" text-anchor="end" fill-opacity="0.85">1.7%</text>
 </svg>
