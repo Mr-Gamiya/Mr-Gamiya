@@ -1,7 +1,7 @@
 /**
- * Aurora Midnight Glass — Bento GitHub Profile Generator
+ * Apple Liquid Glass — Bento GitHub Profile Generator
  *
- * Pulls live commits, contributions, PRs, issues, repo counts, and coding
+ * Aggregates live commits, contributions, PRs, issues, repo counts, and coding
  * languages across ALL owned repositories (public + private when PROFILE_TOKEN
  * is configured) while strictly preventing any private repo name, description,
  * URL, or code from ever being exposed.
@@ -14,45 +14,39 @@ const OWNER = "Mr-Gamiya";
 const OUT = path.join("assets", "generated");
 const README_PATH = "README.md";
 
-// Aurora Midnight Glass Palette
-const BG_1 = "#0b1021";
-const BG_2 = "#111830";
-const CARD = "#131c35";
-const CARD_INNER = "#0d1428";
-const BORDER = "#263354";
-const BORDER_SOFT = "#1f2a47";
-const CYAN = "#22d3ee";
-const VIOLET = "#a855f7";
-const INDIGO = "#6366f1";
-const ROSE = "#f43f5e";
-const EMERALD = "#10b981";
-const AMBER = "#fbbf24";
-const TEXT = "#f8fafc";
-const MUTED = "#94a3b8";
-const SUBTLE = "#64748b";
+// Apple Liquid Glass Palette (Tahoe Sapphire · Glacial Aqua · Crystal Frost)
+const SKY = "#38bdf8";
+const ICE = "#bae6fd";
+const INDIGO = "#818cf8";
+const MINT = "#34d399";
+const CORAL = "#fb7185";
+const AMBER = "#fde047";
+const WHITE = "#ffffff";
+const FROST_TEXT = "#e0f2fe";
+const FROST_MUTED = "#bfdbfe";
 
 const LANG_COLORS = {
   TypeScript: "#38bdf8",
-  JavaScript: "#facc15",
-  Python: "#10b981",
+  JavaScript: "#fde047",
+  Python: "#34d399",
   HTML: "#fb7185",
-  CSS: "#a855f7",
-  SCSS: "#ec4899",
-  PowerShell: "#22d3ee",
+  CSS: "#a78bfa",
+  SCSS: "#f472b6",
+  PowerShell: "#67e8f9",
   Rust: "#fb923c",
-  Java: "#f97316",
+  Java: "#f59e0b",
   "C++": "#f43f5e",
   "C#": "#c084fc",
-  C: "#94a3b8",
-  Dart: "#06b6d4",
+  C: "#cbd5e1",
+  Dart: "#22d3ee",
   Go: "#2dd4bf",
-  Kotlin: "#8b5cf6",
-  PHP: "#818cf8",
+  Kotlin: "#818cf8",
+  PHP: "#93c5fd",
   Shell: "#4ade80",
   Dockerfile: "#60a5fa",
-  Batchfile: "#64748b",
+  Batchfile: "#94a3b8",
   Vue: "#34d399",
-  Svelte: "#ff6b35",
+  Svelte: "#fb923c",
 };
 
 const SKILLICON_MAP = {
@@ -87,21 +81,21 @@ const CURATED_PROJECTS = {
     summary:
       "Event ticketing, QR generator & scanner, PDF/email delivery, and Firebase admin dashboard.",
     tag: "JavaScript · Firebase",
-    accent: CYAN,
+    accent: SKY,
   },
   "MC-Cheat-detector": {
     title: "Minecraft Cheat Scanner",
     summary:
       "Portable, read-only local scanner for Minecraft Java profiles, mods, and runtime checks.",
     tag: "PowerShell · Rust",
-    accent: VIOLET,
+    accent: INDIGO,
   },
   "Aurora-MD-V1": {
     title: "Aurora-MD-V1",
     summary:
       "Aurora MD WhatsApp bot — lightweight messaging automation and modular command assistant.",
     tag: "WhatsApp Bot",
-    accent: ROSE,
+    accent: MINT,
   },
 };
 
@@ -117,7 +111,7 @@ function esc(value) {
 async function api(endpoint, token, body = null) {
   const headers = {
     Accept: "application/vnd.github+json",
-    "User-Agent": "Mr-Gamiya-aurora-bento",
+    "User-Agent": "Mr-Gamiya-liquid-glass",
     "X-GitHub-Api-Version": "2022-11-28",
   };
   if (token) headers.Authorization = `Bearer ${token}`;
@@ -142,7 +136,8 @@ function label(
   content,
   {
     size = 13,
-    color = MUTED,
+    color = FROST_TEXT,
+    opacity = null,
     weight = 500,
     anchor = "start",
     mono = false,
@@ -151,9 +146,10 @@ function label(
 ) {
   const font = mono
     ? "Consolas,ui-monospace,monospace"
-    : "Segoe UI,-apple-system,Arial,sans-serif";
+    : "-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif";
   let extra = anchor !== "start" ? ` text-anchor="${anchor}"` : "";
   if (spacing !== null) extra += ` letter-spacing="${spacing}"`;
+  if (opacity !== null) extra += ` fill-opacity="${opacity}"`;
   return `<text x="${x}" y="${y}" fill="${color}" font-family="${font}" font-size="${size}" font-weight="${weight}"${extra}>${esc(content)}</text>`;
 }
 
@@ -257,7 +253,7 @@ async function fetchContributionsGraphQL(token) {
 async function fetchContributionsFallback() {
   const res = await fetch(
     `https://github.com/users/${encodeURIComponent(OWNER)}/contributions`,
-    { headers: { "User-Agent": "Mr-Gamiya-aurora-bento" } },
+    { headers: { "User-Agent": "Mr-Gamiya-liquid-glass" } },
   );
   const page = await res.text();
   const totalMatch = page.match(/([\d,]+)\s+contributions?\s+in the last year/i);
@@ -367,14 +363,70 @@ function computeActivityMetrics(collection) {
 
 function iconSvg(kind, x, y, color) {
   const paths = {
-    commit: `<circle cx="9" cy="9" r="3" fill="none" stroke="${color}" stroke-width="1.6"/><path d="M2 9h4M12 9h4" stroke="${color}" stroke-width="1.6" stroke-linecap="round"/>`,
-    pr: `<circle cx="5" cy="4.5" r="2" fill="none" stroke="${color}" stroke-width="1.5"/><circle cx="5" cy="13.5" r="2" fill="none" stroke="${color}" stroke-width="1.5"/><circle cx="13" cy="13.5" r="2" fill="none" stroke="${color}" stroke-width="1.5"/><path d="M5 6.5v5M13 11.5V7.5a3 3 0 0 0-3-3H9" fill="none" stroke="${color}" stroke-width="1.5" stroke-linecap="round"/>`,
+    commit: `<circle cx="9" cy="9" r="3" fill="none" stroke="${color}" stroke-width="1.7"/><path d="M2 9h4M12 9h4" stroke="${color}" stroke-width="1.7" stroke-linecap="round"/>`,
+    pr: `<circle cx="5" cy="4.5" r="2" fill="none" stroke="${color}" stroke-width="1.6"/><circle cx="5" cy="13.5" r="2" fill="none" stroke="${color}" stroke-width="1.6"/><circle cx="13" cy="13.5" r="2" fill="none" stroke="${color}" stroke-width="1.6"/><path d="M5 6.5v5M13 11.5V7.5a3 3 0 0 0-3-3H9" fill="none" stroke="${color}" stroke-width="1.6" stroke-linecap="round"/>`,
     flame: `<path d="M9.6 2.2c.4 2.4-1.4 3.7-2.2 5-.7 1.1-.9 2-.9 2.9 0 2 1.5 3.6 3.5 3.6s3.5-1.6 3.5-3.8c0-2.7-1.7-5.5-3.9-7.7Z" fill="none" stroke="${color}" stroke-width="1.6" stroke-linejoin="round"/>`,
-    spark: `<path d="M9 2l1.8 4.6L15.5 8.5l-4.7 1.9L9 15l-1.8-4.6L2.5 8.5l4.7-1.9L9 2Z" fill="none" stroke="${color}" stroke-width="1.5" stroke-linejoin="round"/>`,
-    repo: `<path d="M3.5 4.2A1.5 1.5 0 0 1 5 2.7h8a1.5 1.5 0 0 1 1.5 1.5v10.6a.5.5 0 0 1-.8.4L9 11.5l-4.7 3.7a.5.5 0 0 1-.8-.4V4.2Z" fill="none" stroke="${color}" stroke-width="1.5" stroke-linejoin="round"/>`,
-    lock: `<rect x="4" y="8" width="10" height="7.5" rx="2" fill="none" stroke="${color}" stroke-width="1.5"/><path d="M6.2 8V6a2.8 2.8 0 0 1 5.6 0v2" fill="none" stroke="${color}" stroke-width="1.5"/>`,
+    spark: `<path d="M9 2l1.8 4.6L15.5 8.5l-4.7 1.9L9 15l-1.8-4.6L2.5 8.5l4.7-1.9L9 2Z" fill="none" stroke="${color}" stroke-width="1.6" stroke-linejoin="round"/>`,
+    repo: `<path d="M3.5 4.2A1.5 1.5 0 0 1 5 2.7h8a1.5 1.5 0 0 1 1.5 1.5v10.6a.5.5 0 0 1-.8.4L9 11.5l-4.7 3.7a.5.5 0 0 1-.8-.4V4.2Z" fill="none" stroke="${color}" stroke-width="1.6" stroke-linejoin="round"/>`,
+    lock: `<rect x="4" y="8" width="10" height="7.5" rx="2" fill="none" stroke="${color}" stroke-width="1.6"/><path d="M6.2 8V6a2.8 2.8 0 0 1 5.6 0v2" fill="none" stroke="${color}" stroke-width="1.6"/>`,
   };
   return `<g transform="translate(${x},${y})">${paths[kind]}</g>`;
+}
+
+function liquidDefs(uid) {
+  return `<defs>
+  <linearGradient id="tahoe-${uid}" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#071024"/>
+    <stop offset="50%" stop-color="#0e2046"/>
+    <stop offset="100%" stop-color="#08142b"/>
+  </linearGradient>
+  <radialGradient id="orb1-${uid}" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.62"/>
+    <stop offset="60%" stop-color="#1d4ed8" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#071024" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="orb2-${uid}" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.56"/>
+    <stop offset="60%" stop-color="#06b6d4" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#071024" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="orb3-${uid}" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#818cf8" stop-opacity="0.46"/>
+    <stop offset="65%" stop-color="#6366f1" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#071024" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="orb4-${uid}" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#f472b6" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#071024" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="glass-${uid}" x1="0" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+    <stop offset="45%" stop-color="#e0f2fe" stop-opacity="0.07"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+  </linearGradient>
+  <linearGradient id="pill-${uid}" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.05"/>
+  </linearGradient>
+  <linearGradient id="rim-${uid}" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+    <stop offset="30%" stop-color="#bae6fd" stop-opacity="0.32"/>
+    <stop offset="68%" stop-color="#c4b5fd" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0.44"/>
+  </linearGradient>
+  <linearGradient id="pillrim-${uid}" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.54"/>
+    <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0.30"/>
+  </linearGradient>
+  <linearGradient id="dome-${uid}" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.20"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="shadow-${uid}" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020617" flood-opacity="0.46"/>
+  </filter>
+</defs>`;
 }
 
 function renderBentoDashboard(user, summary, totals, metrics) {
@@ -383,19 +435,19 @@ function renderBentoDashboard(user, summary, totals, metrics) {
     .slice(0, 8);
   const totalBytes = ranking.reduce((sum, [, v]) => sum + v, 0) || 1;
   const langCount = Object.keys(totals).length;
-  const fallbackPalette = [CYAN, AMBER, EMERALD, ROSE, VIOLET, INDIGO, "#fb923c", "#60a5fa"];
+  const fallbackPalette = [SKY, AMBER, MINT, CORAL, INDIGO, "#f472b6", "#fb923c", "#67e8f9"];
 
-  // Donut Chart (left side of bottom Bento card)
+  // Glossy Donut Chart inside Bottom Liquid Glass Card
   const cx = 132;
-  const cy = 312;
-  const radius = 56;
+  const cy = 320;
+  const radius = 54;
   const circ = 2 * Math.PI * radius;
   let offset = 0;
   const donutSlices = [];
   ranking.forEach(([name, amount], idx) => {
     const frac = amount / totalBytes;
     const rawLen = frac * circ;
-    const segLen = Math.max(2.2, rawLen - 3.2);
+    const segLen = Math.max(2.4, rawLen - 3.4);
     const color = LANG_COLORS[name] || fallbackPalette[idx % fallbackPalette.length];
     donutSlices.push(
       `<circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="${color}" stroke-width="14" stroke-dasharray="${segLen.toFixed(2)} ${(circ - segLen).toFixed(2)}" stroke-dashoffset="${(-offset).toFixed(2)}" stroke-linecap="butt"/>`,
@@ -403,136 +455,130 @@ function renderBentoDashboard(user, summary, totals, metrics) {
     offset += rawLen;
   });
 
-  // Language 2-column bars on right side of bottom Bento card
+  // Frosted Glass Language Capsules (2 columns)
   const langRows = [];
   ranking.forEach(([name, amount], idx) => {
     const col = idx % 2;
     const row = Math.floor(idx / 2);
-    const x = 250 + col * 308;
-    const y = 254 + row * 34;
+    const x = 248 + col * 308;
+    const y = 260 + row * 35;
     const pct = (amount / totalBytes) * 100;
     const pctText = pct < 10 ? `${pct.toFixed(1)}%` : `${Math.round(pct)}%`;
     const color = LANG_COLORS[name] || fallbackPalette[idx % fallbackPalette.length];
-    const barW = Math.max(5, Math.round((amount / totalBytes) * 130));
+    const barW = Math.max(6, Math.round((amount / totalBytes) * 124));
     langRows.push(
-      `<rect x="${x}" y="${y}" width="292" height="27" rx="8" fill="${CARD_INNER}" stroke="${BORDER_SOFT}"/>`,
-      `<circle cx="${x + 15}" cy="${y + 13.5}" r="4.2" fill="${color}"/>`,
-      label(x + 28, y + 17.5, name, { size: 12, color: TEXT, weight: 600 }),
-      `<rect x="${x + 114}" y="${y + 10.5}" width="126" height="6" rx="3" fill="#18223d"/>`,
-      `<rect x="${x + 114}" y="${y + 10.5}" width="${barW}" height="6" rx="3" fill="${color}"/>`,
-      label(x + 280, y + 17.5, pctText, { size: 11.2, color: MUTED, weight: 600, anchor: "end", mono: true }),
+      `<rect x="${x}" y="${y}" width="292" height="28" rx="14" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="0.9"/>`,
+      `<circle cx="${x + 16}" cy="${y + 14}" r="4.5" fill="${color}"/>`,
+      label(x + 29, y + 18, name, { size: 12, color: WHITE, weight: 600 }),
+      `<rect x="${x + 114}" y="${y + 10.5}" width="124" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.14"/>`,
+      `<rect x="${x + 114}" y="${y + 10.5}" width="${barW}" height="7" rx="3.5" fill="${color}"/>`,
+      label(x + 280, y + 18, pctText, { size: 11.2, color: FROST_TEXT, opacity: 0.85, weight: 600, anchor: "end", mono: true }),
     );
   });
 
-  const scopePill = summary.hasPrivateAccess ? "PUBLIC + PRIVATE SYNC" : "PUBLIC SYNC";
+  const scopePill = summary.hasPrivateAccess ? "Public + Private" : "Public Sync";
   const repoSub = summary.privateTotal > 0
     ? `${summary.publicTotal} public · ${summary.privateTotal} private`
     : `${summary.ownTotal} original builds`;
 
   const commitPills = [
-    ["COMMITS", String(metrics.commits), "commit", CYAN],
-    ["PULL REQS", String(metrics.prs), "pr", VIOLET],
-    ["ISSUES / REV", String(metrics.issues), "spark", ROSE],
-    ["STREAK", `${metrics.longestStreak}d max`, "flame", EMERALD],
+    ["Commits", String(metrics.commits), "commit", SKY],
+    ["Pull Reqs", String(metrics.prs), "pr", INDIGO],
+    ["Issues & Rev", String(metrics.issues), "spark", CORAL],
+    ["Max Streak", `${metrics.longestStreak}d`, "flame", MINT],
   ];
 
   const commitPillSvg = [];
   commitPills.forEach(([title, val, icon, accent], idx) => {
     const px = 42 + idx * 124;
     commitPillSvg.push(
-      `<rect x="${px}" y="114" width="114" height="62" rx="12" fill="${CARD_INNER}" stroke="${BORDER_SOFT}"/>`,
-      `<rect x="${px + 12}" y="114" width="32" height="2.5" rx="1.2" fill="${accent}"/>`,
-      iconSvg(icon, px + 88, 124, accent),
-      label(px + 12, 146, val, { size: 17, color: TEXT, weight: 800 }),
-      label(px + 12, 165, title, { size: 9.2, color: MUTED, weight: 700, spacing: 0.7 }),
+      `<rect x="${px}" y="118" width="114" height="64" rx="16" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="1"/>`,
+      iconSvg(icon, px + 88, 128, accent),
+      label(px + 14, 150, val, { size: 18, color: WHITE, weight: 700 }),
+      label(px + 14, 169, title, { size: 10.5, color: FROST_MUTED, opacity: 0.82, weight: 600 }),
     );
   });
 
   const totalLabelX = 42 + String(metrics.total).length * 26 + 14;
   const repoLabelX = 580 + String(summary.allTotal).length * 26 + 14;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="422" viewBox="0 0 900 422" role="img" aria-label="Aurora Bento GitHub Dashboard for Mr-Gamiya">
-<defs>
-  <linearGradient id="bg-bento" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="${BG_1}"/>
-    <stop offset="100%" stop-color="${BG_2}"/>
-  </linearGradient>
-  <linearGradient id="aurora-bar" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="${CYAN}"/>
-    <stop offset="50%" stop-color="${VIOLET}"/>
-    <stop offset="100%" stop-color="${ROSE}"/>
-  </linearGradient>
-  <linearGradient id="hero-num" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#ffffff"/>
-    <stop offset="55%" stop-color="#a5f3fc"/>
-    <stop offset="100%" stop-color="#d8b4fe"/>
-  </linearGradient>
-  <radialGradient id="glow-tl" cx="20%" cy="15%" r="55%">
-    <stop offset="0%" stop-color="${INDIGO}" stop-opacity="0.22"/>
-    <stop offset="100%" stop-color="${BG_1}" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="glow-br" cx="85%" cy="85%" r="55%">
-    <stop offset="0%" stop-color="${ROSE}" stop-opacity="0.16"/>
-    <stop offset="100%" stop-color="${BG_1}" stop-opacity="0"/>
-  </radialGradient>
-  <clipPath id="bento-clip"><rect x="2" y="2" width="896" height="418" rx="22"/></clipPath>
-</defs>
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="434" viewBox="0 0 900 434" role="img" aria-label="Apple Liquid Glass Bento Dashboard for Mr-Gamiya">
+${liquidDefs("bd")}
+<clipPath id="outer-bd"><rect x="4" y="4" width="892" height="426" rx="28"/></clipPath>
+<clipPath id="tl-bd"><rect x="24" y="24" width="522" height="176" rx="22"/></clipPath>
+<clipPath id="tr-bd"><rect x="562" y="24" width="314" height="176" rx="22"/></clipPath>
+<clipPath id="bt-bd"><rect x="24" y="216" width="852" height="194" rx="22"/></clipPath>
 
-<rect x="2" y="2" width="896" height="418" rx="22" fill="url(#bg-bento)" stroke="${BORDER}" stroke-width="1.5"/>
-<g clip-path="url(#bento-clip)">
-  <rect x="2" y="2" width="896" height="418" fill="url(#glow-tl)"/>
-  <rect x="2" y="2" width="896" height="418" fill="url(#glow-br)"/>
-  <rect x="2" y="2" width="896" height="3" fill="url(#aurora-bar)"/>
+<!-- Tahoe Refractive Wallpaper Frame -->
+<rect x="4" y="4" width="892" height="426" rx="28" fill="url(#tahoe-bd)" stroke="url(#rim-bd)" stroke-opacity="0.52" stroke-width="1.4"/>
+<g clip-path="url(#outer-bd)">
+  <circle cx="170" cy="110" r="260" fill="url(#orb1-bd)"/>
+  <circle cx="770" cy="120" r="240" fill="url(#orb2-bd)"/>
+  <circle cx="480" cy="370" r="280" fill="url(#orb3-bd)"/>
+  <circle cx="140" cy="360" r="190" fill="url(#orb4-bd)"/>
 </g>
 
-<!-- TOP-LEFT BENTO CARD: Commits & Contributions -->
-<rect x="24" y="24" width="522" height="170" rx="16" fill="${CARD}" stroke="${BORDER}" stroke-width="1.2"/>
-${label(42, 50, "CONTRIBUTIONS & COMMITS", { size: 11.5, color: CYAN, weight: 700, spacing: 1.4 })}
-<rect x="366" y="34" width="162" height="22" rx="11" fill="${CARD_INNER}" stroke="${EMERALD}" stroke-opacity="0.45"/>
-<circle cx="380" cy="45" r="3.5" fill="${EMERALD}"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/></circle>
-${label(390, 48.5, scopePill, { size: 9.2, color: "#a7f3d0", weight: 700, mono: true })}
-<text x="42" y="96" fill="url(#hero-num)" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="42" font-weight="900">${esc(metrics.total)}</text>
-${label(totalLabelX, 82, "contributions in the past year", { size: 13, color: TEXT, weight: 600 })}
-${label(totalLabelX, 100, `${metrics.activeDays} active days  ·  peak: ${metrics.peakDay}/day`, { size: 11, color: MUTED, weight: 500, mono: true })}
+<!-- TOP-LEFT LIQUID GLASS TILE: Contributions & Commits -->
+<g filter="url(#shadow-bd)">
+  <rect x="24" y="24" width="522" height="176" rx="22" fill="url(#glass-bd)" stroke="url(#rim-bd)" stroke-width="1.3"/>
+</g>
+<g clip-path="url(#tl-bd)">
+  <ellipse cx="285" cy="14" rx="310" ry="54" fill="url(#dome-bd)"/>
+</g>
+${label(42, 52, "Contributions & Commits", { size: 13.5, color: FROST_TEXT, opacity: 0.9, weight: 700 })}
+<rect x="386" y="34" width="142" height="26" rx="13" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="0.9"/>
+<circle cx="402" cy="47" r="3.8" fill="${MINT}"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/></circle>
+${label(414, 51, scopePill, { size: 10.5, color: WHITE, weight: 600 })}
+${label(42, 100, String(metrics.total), { size: 42, color: WHITE, weight: 800 })}
+${label(totalLabelX, 85, "past-year contributions", { size: 13.5, color: WHITE, weight: 600 })}
+${label(totalLabelX, 104, `${metrics.activeDays} active days · peak ${metrics.peakDay}/day`, { size: 11.2, color: ICE, opacity: 0.85, weight: 500 })}
 ${commitPillSvg.join("\n")}
 
-<!-- TOP-RIGHT BENTO CARD: Repos & Impact -->
-<rect x="562" y="24" width="314" height="170" rx="16" fill="${CARD}" stroke="${BORDER}" stroke-width="1.2"/>
-${label(580, 50, "REPOSITORIES & IMPACT", { size: 11.5, color: VIOLET, weight: 700, spacing: 1.4 })}
-${iconSvg("repo", 840, 36, VIOLET)}
-<text x="580" y="96" fill="url(#hero-num)" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="42" font-weight="900">${esc(summary.allTotal)}</text>
-${label(repoLabelX, 82, "owned repos", { size: 13.5, color: TEXT, weight: 600 })}
-${label(repoLabelX, 100, repoSub, { size: 11, color: "#c4b5fd", weight: 600, mono: true })}
+<!-- TOP-RIGHT LIQUID GLASS TILE: Repositories & Impact -->
+<g filter="url(#shadow-bd)">
+  <rect x="562" y="24" width="314" height="176" rx="22" fill="url(#glass-bd)" stroke="url(#rim-bd)" stroke-width="1.3"/>
+</g>
+<g clip-path="url(#tr-bd)">
+  <ellipse cx="719" cy="14" rx="200" ry="52" fill="url(#dome-bd)"/>
+</g>
+${label(580, 52, "Repositories & Impact", { size: 13.5, color: FROST_TEXT, opacity: 0.9, weight: 700 })}
+${iconSvg("repo", 840, 38, ICE)}
+${label(580, 100, String(summary.allTotal), { size: 42, color: WHITE, weight: 800 })}
+${label(repoLabelX, 85, "owned repos", { size: 13.5, color: WHITE, weight: 600 })}
+${label(repoLabelX, 104, repoSub, { size: 11.2, color: ICE, opacity: 0.88, weight: 600 })}
 
-<rect x="580" y="114" width="86" height="62" rx="12" fill="${CARD_INNER}" stroke="${BORDER_SOFT}"/>
-<rect x="592" y="114" width="28" height="2.5" rx="1.2" fill="${AMBER}"/>
-${label(592, 146, String(summary.stars), { size: 19, color: TEXT, weight: 800 })}
-${label(592, 165, "STARS", { size: 9.2, color: MUTED, weight: 700, spacing: 0.7 })}
+<rect x="580" y="118" width="86" height="64" rx="16" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="1"/>
+${label(594, 150, String(summary.stars), { size: 20, color: WHITE, weight: 700 })}
+${label(594, 169, "Stars", { size: 10.5, color: FROST_MUTED, opacity: 0.82, weight: 600 })}
 
-<rect x="676" y="114" width="86" height="62" rx="12" fill="${CARD_INNER}" stroke="${BORDER_SOFT}"/>
-<rect x="688" y="114" width="28" height="2.5" rx="1.2" fill="${CYAN}"/>
-${label(688, 146, String(user.followers), { size: 19, color: TEXT, weight: 800 })}
-${label(688, 165, "FOLLOWERS", { size: 9.2, color: MUTED, weight: 700, spacing: 0.7 })}
+<rect x="676" y="118" width="86" height="64" rx="16" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="1"/>
+${label(690, 150, String(user.followers), { size: 20, color: WHITE, weight: 700 })}
+${label(690, 169, "Followers", { size: 10.5, color: FROST_MUTED, opacity: 0.82, weight: 600 })}
 
-<rect x="772" y="114" width="86" height="62" rx="12" fill="${CARD_INNER}" stroke="${BORDER_SOFT}"/>
-<rect x="784" y="114" width="28" height="2.5" rx="1.2" fill="${ROSE}"/>
-${label(784, 146, String(langCount), { size: 19, color: TEXT, weight: 800 })}
-${label(784, 165, "LANGS", { size: 9.2, color: MUTED, weight: 700, spacing: 0.7 })}
+<rect x="772" y="118" width="86" height="64" rx="16" fill="url(#pill-bd)" stroke="url(#pillrim-bd)" stroke-width="1"/>
+${label(786, 150, String(langCount), { size: 20, color: WHITE, weight: 700 })}
+${label(786, 169, "Langs", { size: 10.5, color: FROST_MUTED, opacity: 0.82, weight: 600 })}
 
-<!-- BOTTOM BENTO CARD: Code DNA Donut + Top 8 Languages -->
-<rect x="24" y="210" width="852" height="190" rx="16" fill="${CARD}" stroke="${BORDER}" stroke-width="1.2"/>
-${label(42, 236, "CODE DNA · TOP LANGUAGES", { size: 11.5, color: ROSE, weight: 700, spacing: 1.4 })}
-${label(856, 236, summary.hasPrivateAccess ? "AGGREGATED ACROSS PUBLIC & PRIVATE REPOS · ZERO CODE LEAK" : "PUBLIC ORIGINAL REPOS", { size: 9.5, color: SUBTLE, weight: 700, anchor: "end", mono: true })}
+<!-- BOTTOM LIQUID GLASS TILE: Code DNA Donut + Languages -->
+<g filter="url(#shadow-bd)">
+  <rect x="24" y="216" width="852" height="194" rx="22" fill="url(#glass-bd)" stroke="url(#rim-bd)" stroke-width="1.3"/>
+</g>
+<g clip-path="url(#bt-bd)">
+  <ellipse cx="450" cy="204" rx="480" ry="56" fill="url(#dome-bd)"/>
+</g>
+${label(42, 244, "Code DNA · Top Languages", { size: 13.5, color: FROST_TEXT, opacity: 0.9, weight: 700 })}
+${label(856, 244, summary.hasPrivateAccess ? "Public + Private · Zero code leak" : "Public original repositories", { size: 11, color: ICE, opacity: 0.72, weight: 500, anchor: "end" })}
 
-<!-- Donut Chart -->
-<circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="#18223d" stroke-width="14"/>
+<!-- Crystal Glass Donut Ring -->
+<circle cx="${cx}" cy="${cy}" r="${radius}" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" stroke-width="14"/>
 <g transform="rotate(-90 ${cx} ${cy})">
   ${donutSlices.join("\n  ")}
 </g>
-${label(cx, cy + 4, String(langCount), { size: 28, color: TEXT, weight: 900, anchor: "middle" })}
-${label(cx, cy + 21, "LANGUAGES", { size: 9, color: MUTED, weight: 700, anchor: "middle", spacing: 1.0 })}
+<circle cx="${cx}" cy="${cy}" r="${radius - 9}" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+${label(cx, cy + 5, String(langCount), { size: 28, color: WHITE, weight: 800, anchor: "middle" })}
+${label(cx, cy + 21, "LANGUAGES", { size: 9.2, color: ICE, opacity: 0.85, weight: 700, anchor: "middle", spacing: 0.9 })}
 
-<!-- Language Breakdown Bars -->
+<!-- Frosted Language Capsules -->
 ${langRows.join("\n")}
 </svg>`;
 }
@@ -554,20 +600,21 @@ function renderShowcase(featured, privateTotal) {
   const cols = featured.length >= 3 ? 3 : Math.max(1, featured.length);
   const gap = 16;
   const cardW = Math.floor((852 - gap * (cols - 1)) / cols);
-  const cardH = 148;
-  const accents = [CYAN, VIOLET, ROSE, EMERALD];
+  const cardH = 152;
+  const accents = [SKY, INDIGO, MINT, CORAL];
 
   const privBadgeText = privateTotal > 0
-    ? `+${privateTotal} PRIVATE BUILDS (HIDDEN)`
-    : `${featured.length} PUBLIC RELEASES`;
-  const privBadgeW = privateTotal > 0 ? 206 : 148;
+    ? `+${privateTotal} Private Builds (Hidden)`
+    : `${featured.length} Public Releases`;
+  const privBadgeW = privateTotal > 0 ? 196 : 140;
 
   const cards = [];
+  const clips = [];
   featured.forEach((repo, idx) => {
     const col = idx % cols;
     const row = Math.floor(idx / cols);
     const x = 24 + col * (cardW + gap);
-    const y = 58 + row * (cardH + 16);
+    const y = 62 + row * (cardH + 16);
 
     const meta = CURATED_PROJECTS[repo.name] || {};
     const title = meta.title || repo.name;
@@ -577,20 +624,22 @@ function renderShowcase(featured, privateTotal) {
     const lines = wrapText(summaryRaw, cols === 3 ? 34 : 54, 3);
     const updated = formatMonthYear(repo.updated_at || repo.pushed_at);
 
+    clips.push(`<clipPath id="sc-${idx}"><rect x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="20"/></clipPath>`);
     cards.push(
-      `<rect x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="15" fill="${CARD}" stroke="${BORDER}" stroke-width="1.2"/>`,
-      `<rect x="${x + 16}" y="${y}" width="64" height="3" rx="1.5" fill="${accent}"/>`,
-      iconSvg("repo", x + 16, y + 18, accent),
-      label(x + 40, y + 32, title, { size: 14.5, color: TEXT, weight: 700 }),
+      `<g filter="url(#shadow-sc)"><rect x="${x}" y="${y}" width="${cardW}" height="${cardH}" rx="20" fill="url(#glass-sc)" stroke="url(#rim-sc)" stroke-width="1.3"/></g>`,
+      `<g clip-path="url(#sc-${idx})"><ellipse cx="${x + cardW / 2}" cy="${y - 8}" rx="${cardW * 0.65}" ry="46" fill="url(#dome-sc)"/></g>`,
+      iconSvg("repo", x + 18, y + 18, accent),
+      label(x + 42, y + 32, title, { size: 15, color: WHITE, weight: 700 }),
       ...lines.map((line, li) =>
-        label(x + 16, y + 57 + li * 16.5, line, { size: 11.2, color: MUTED, weight: 500 }),
+        label(x + 18, y + 58 + li * 16.5, line, { size: 11.4, color: FROST_TEXT, opacity: 0.82, weight: 500 }),
       ),
-      `<path d="M${x + 16} ${y + 112}H${x + cardW - 16}" stroke="${BORDER_SOFT}" stroke-width="1"/>`,
-      `<circle cx="${x + 21}" cy="${y + 130}" r="4.5" fill="${accent}"/>`,
-      label(x + 32, y + 134, tagText, { size: 10.8, color: TEXT, weight: 600 }),
-      label(x + cardW - 16, y + 134, `★ ${repo.stargazers_count} · ${updated}`, {
-        size: 10.2,
-        color: SUBTLE,
+      `<path d="M${x + 18} ${y + 114}H${x + cardW - 18}" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>`,
+      `<circle cx="${x + 23}" cy="${y + 132}" r="4.5" fill="${accent}"/>`,
+      label(x + 34, y + 136, tagText, { size: 11, color: WHITE, weight: 600 }),
+      label(x + cardW - 18, y + 136, `★ ${repo.stargazers_count} · ${updated}`, {
+        size: 10.5,
+        color: ICE,
+        opacity: 0.78,
         weight: 600,
         anchor: "end",
         mono: true,
@@ -599,29 +648,24 @@ function renderShowcase(featured, privateTotal) {
   });
 
   const rows = Math.max(1, Math.ceil(featured.length / cols));
-  const height = 74 + rows * (cardH + 16) - 8;
+  const height = 82 + rows * (cardH + 16) - 8;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="${height}" viewBox="0 0 900 ${height}" role="img" aria-label="Featured public releases by Mr-Gamiya">
-<defs>
-  <linearGradient id="bg-show" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="${BG_1}"/>
-    <stop offset="100%" stop-color="${BG_2}"/>
-  </linearGradient>
-  <linearGradient id="edge-show" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="${CYAN}"/>
-    <stop offset="50%" stop-color="${VIOLET}"/>
-    <stop offset="100%" stop-color="${ROSE}"/>
-  </linearGradient>
-  <clipPath id="show-clip"><rect x="2" y="2" width="896" height="${height - 4}" rx="22"/></clipPath>
-</defs>
-<rect x="2" y="2" width="896" height="${height - 4}" rx="22" fill="url(#bg-show)" stroke="${BORDER}" stroke-width="1.5"/>
-<g clip-path="url(#show-clip)">
-  <rect x="2" y="2" width="896" height="3" fill="url(#edge-show)"/>
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="${height}" viewBox="0 0 900 ${height}" role="img" aria-label="Apple Liquid Glass Public Showcase for Mr-Gamiya">
+${liquidDefs("sc")}
+<clipPath id="outer-sc"><rect x="4" y="4" width="892" height="${height - 8}" rx="28"/></clipPath>
+${clips.join("\n")}
+
+<rect x="4" y="4" width="892" height="${height - 8}" rx="28" fill="url(#tahoe-sc)" stroke="url(#rim-sc)" stroke-opacity="0.52" stroke-width="1.4"/>
+<g clip-path="url(#outer-sc)">
+  <circle cx="150" cy="60" r="220" fill="url(#orb1-sc)"/>
+  <circle cx="760" cy="180" r="230" fill="url(#orb2-sc)"/>
+  <circle cx="450" cy="210" r="200" fill="url(#orb3-sc)"/>
 </g>
-${label(26, 38, "PUBLIC SHOWCASE", { size: 12.5, color: CYAN, weight: 700, spacing: 1.8 })}
-<rect x="${876 - privBadgeW}" y="21" width="${privBadgeW}" height="24" rx="12" fill="${CARD_INNER}" stroke="${VIOLET}" stroke-opacity="0.45"/>
-${privateTotal > 0 ? iconSvg("lock", 876 - privBadgeW + 8, 24, "#c4b5fd") : ""}
-${label(876 - privBadgeW / 2 + (privateTotal > 0 ? 8 : 0), 36.5, privBadgeText, { size: 9.5, color: "#d8b4fe", weight: 700, anchor: "middle", mono: true })}
+
+${label(28, 41, "Public Showcase", { size: 15, color: WHITE, weight: 700 })}
+<rect x="${876 - privBadgeW}" y="22" width="${privBadgeW}" height="28" rx="14" fill="url(#pill-sc)" stroke="url(#pillrim-sc)" stroke-width="1"/>
+${privateTotal > 0 ? iconSvg("lock", 876 - privBadgeW + 9, 27, ICE) : ""}
+${label(876 - privBadgeW / 2 + (privateTotal > 0 ? 8 : 0), 40, privBadgeText, { size: 10.8, color: WHITE, weight: 600, anchor: "middle" })}
 ${cards.join("\n")}
 </svg>`;
 }
@@ -676,8 +720,6 @@ async function main() {
     : await fetchContributionsFallback();
   const metrics = computeActivityMetrics(collection);
 
-  // Aggregate language bytes across ALL owned non-fork repos (public + private).
-  // Private repo names, descriptions, and code are NEVER logged or emitted.
   const totals = {};
   for (const repo of ownRepos) {
     try {
@@ -700,7 +742,7 @@ async function main() {
   syncReadmeTechIcons(totals);
 
   console.log(
-    `Generated Aurora Bento SVGs (${featured.length} public featured, ${summary.privateTotal} private counted anonymously, ${Object.keys(totals).length} langs, ${metrics.total} contributions, ${metrics.commits} commits)`,
+    `Generated Apple Liquid Glass SVGs (${featured.length} public featured, ${summary.privateTotal} private counted anonymously, ${Object.keys(totals).length} langs, ${metrics.total} contributions, ${metrics.commits} commits)`,
   );
 }
 

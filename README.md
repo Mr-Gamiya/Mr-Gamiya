@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Gamitha — Full-Stack Developer & Systems Builder" width="100%" />
+<img src="assets/hero.svg" alt="Gamitha — Apple Liquid Glass Developer Portfolio" width="100%" />
 
 <br /><br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&amp;weight=600&amp;size=21&amp;duration=2800&amp;pause=850&amp;color=A5F3FC&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Full-Stack+TypeScript+%26+JavaScript+Builder;Python+Automation+%C2%B7+Rust+%26+PowerShell+Tools;Shipping+Web+Apps%2C+Bots+%26+Stealth+Builds" alt="Animated developer intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&amp;weight=600&amp;size=21&amp;duration=2800&amp;pause=850&amp;color=BAE6FD&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Full-Stack+TypeScript+%26+JavaScript+Developer;Python+Automation+%C2%B7+Rust+%26+PowerShell+Utilities;Designing+Clean+Web+Apps%2C+Bots+%26+Private+Builds" alt="Animated developer intro" />
 
 <br />
 
-<a href="https://github.com/Mr-Gamiya?tab=repositories"><img src="https://img.shields.io/badge/Projects-111830?style=for-the-badge&amp;logo=github&amp;logoColor=22D3EE" alt="Projects" /></a>
-<img src="https://img.shields.io/badge/Savior%20Stack-111830?style=for-the-badge&amp;logo=stacks&amp;logoColor=A855F7" alt="Savior Stack" />
-<img src="https://img.shields.io/badge/Sri%20Lanka-111830?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=10B981" alt="Sri Lanka" />
-<img src="https://komarev.com/ghpvc/?username=Mr-Gamiya&amp;label=VIEWS&amp;color=8b5cf6&amp;style=for-the-badge" alt="Profile Views" />
+<a href="https://github.com/Mr-Gamiya?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0d1d3f?style=for-the-badge&amp;logo=github&amp;logoColor=E0F2FE" alt="Repositories" /></a>
+<img src="https://img.shields.io/badge/Savior%20Stack-0d1d3f?style=for-the-badge&amp;logo=stacks&amp;logoColor=38BDF8" alt="Savior Stack" />
+<img src="https://img.shields.io/badge/Sri%20Lanka-0d1d3f?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=34D399" alt="Sri Lanka" />
+<img src="https://komarev.com/ghpvc/?username=Mr-Gamiya&amp;label=VIEWS&amp;color=0284c7&amp;style=for-the-badge" alt="Profile Views" />
 
 <br /><br />
 
@@ -32,11 +32,11 @@
 
 <div align="center">
 
-<img src="assets/generated/bento-dashboard.svg" alt="Live Bento GitHub dashboard showing commits, contributions, repos, and top languages across public and private repositories" width="100%" />
+<img src="assets/generated/bento-dashboard.svg" alt="Apple Liquid Glass Bento Dashboard showing commits, contributions, repos, and top languages across public and private repositories" width="100%" />
 
 <br /><br />
 
-<img src="https://streak-stats.demolab.com?user=Mr-Gamiya&amp;hide_border=false&amp;border=263354&amp;border_radius=16&amp;background=0B1021&amp;ring=22D3EE&amp;fire=F43F5E&amp;currStreakNum=F8FAFC&amp;sideNums=F8FAFC&amp;currStreakLabel=22D3EE&amp;sideLabels=94A3B8&amp;dates=64748B&amp;stroke=1F2A47" alt="Live GitHub contribution streak for Mr-Gamiya" />
+<img src="https://streak-stats.demolab.com?user=Mr-Gamiya&amp;hide_border=false&amp;border=60A5FA&amp;border_radius=20&amp;background=08142B&amp;ring=38BDF8&amp;fire=E0F2FE&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=BAE6FD&amp;sideLabels=BFDBFE&amp;dates=93C5FD&amp;stroke=1E3A6D" alt="Live GitHub contribution streak for Mr-Gamiya" />
 
 </div>
 
@@ -47,7 +47,7 @@
 <div align="center">
 
 <!-- TECH-STACK:START -->
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,powershell,java,rust,bash,cpp,docker,dart,firebase,git,github&amp;theme=dark" alt="Auto-detected tech stack across public and private repositories" />
+<img src="https://skillicons.dev/icons?i=powershell,rust,js,css,py,cpp,html,ts,java,docker,dart,firebase,git,github&amp;theme=dark" alt="Auto-detected tech stack across public and private repositories" />
 <!-- TECH-STACK:END -->
 
 <br />
@@ -72,7 +72,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Mr-Gamiya/Mr-Gamiya/output/github-snake-dark.svg" alt="Aurora contribution snake for Mr-Gamiya, updated daily" width="100%" />
+<img src="https://raw.githubusercontent.com/Mr-Gamiya/Mr-Gamiya/output/github-snake-dark.svg" alt="Liquid Glass contribution snake for Mr-Gamiya, updated daily" width="100%" />
 
 </div>
 
@@ -86,9 +86,9 @@
 
 <br /><br />
 
-<a href="https://github.com/Mr-Gamiya/school"><img src="https://img.shields.io/badge/LUMIRA%20%E2%80%9926-131c35?style=for-the-badge&amp;logo=firebase&amp;logoColor=22D3EE" alt="LUMIRA '26" /></a>
-<a href="https://github.com/Mr-Gamiya/MC-Cheat-detector"><img src="https://img.shields.io/badge/MC%20Cheat%20Scanner-131c35?style=for-the-badge&amp;logo=rust&amp;logoColor=A855F7" alt="Minecraft Cheat Scanner" /></a>
-<a href="https://github.com/Mr-Gamiya/Aurora-MD-V1"><img src="https://img.shields.io/badge/Aurora--MD--V1-131c35?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=F43F5E" alt="Aurora-MD-V1" /></a>
+<a href="https://github.com/Mr-Gamiya/school"><img src="https://img.shields.io/badge/LUMIRA%20%E2%80%9926-0d1d3f?style=for-the-badge&amp;logo=firebase&amp;logoColor=38BDF8" alt="LUMIRA '26" /></a>
+<a href="https://github.com/Mr-Gamiya/MC-Cheat-detector"><img src="https://img.shields.io/badge/MC%20Cheat%20Scanner-0d1d3f?style=for-the-badge&amp;logo=rust&amp;logoColor=818CF8" alt="Minecraft Cheat Scanner" /></a>
+<a href="https://github.com/Mr-Gamiya/Aurora-MD-V1"><img src="https://img.shields.io/badge/Aurora--MD--V1-0d1d3f?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=34D399" alt="Aurora-MD-V1" /></a>
 
 </div>
 
@@ -98,9 +98,9 @@
 
 <div align="center">
 
-<a href="https://github.com/Mr-Gamiya"><img src="https://img.shields.io/badge/GitHub-Mr--Gamiya-111830?style=for-the-badge&amp;logo=github&amp;logoColor=22D3EE" alt="GitHub Profile" /></a>
-<a href="https://github.com/Mr-Gamiya?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-111830?style=for-the-badge&amp;logo=git&amp;logoColor=A855F7" alt="All Repositories" /></a>
-<a href="https://github.com/Mr-Gamiya?tab=stars"><img src="https://img.shields.io/badge/Starred-Collection-111830?style=for-the-badge&amp;logo=sparkpost&amp;logoColor=F43F5E" alt="Starred Repositories" /></a>
+<a href="https://github.com/Mr-Gamiya"><img src="https://img.shields.io/badge/GitHub-Mr--Gamiya-0d1d3f?style=for-the-badge&amp;logo=github&amp;logoColor=E0F2FE" alt="GitHub Profile" /></a>
+<a href="https://github.com/Mr-Gamiya?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-0d1d3f?style=for-the-badge&amp;logo=git&amp;logoColor=38BDF8" alt="All Repositories" /></a>
+<a href="https://github.com/Mr-Gamiya?tab=stars"><img src="https://img.shields.io/badge/Starred-Collection-0d1d3f?style=for-the-badge&amp;logo=sparkpost&amp;logoColor=34D399" alt="Starred Repositories" /></a>
 
 <br /><br />
 
