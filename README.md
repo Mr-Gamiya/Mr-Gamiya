@@ -46,7 +46,7 @@ I'm **Gamitha** (`Mr-Gamiya`) — a builder from **Sri Lanka** at **Savior Stack
 <div align="center">
 
 <!-- TECH-STACK:START -->
-<img src="https://skillicons.dev/icons?i=powershell,rust,js,css,py,cpp,html,firebase,git,github&amp;theme=dark" alt="Auto-detected tech stack icons" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,powershell,java,rust,bash,cpp,docker,dart,firebase,git,github&amp;theme=dark" alt="Auto-detected tech stack icons" />
 <!-- TECH-STACK:END -->
 
 <br /><br />
