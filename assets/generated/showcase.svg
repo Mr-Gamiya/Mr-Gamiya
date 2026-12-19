@@ -16,9 +16,9 @@
   <rect x="2" y="2" width="896" height="3" fill="url(#edge-show)"/>
 </g>
 <text x="26" y="38" fill="#22d3ee" font-family="Segoe UI,-apple-system,Arial,sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.8">PUBLIC SHOWCASE</text>
-<rect x="728" y="21" width="148" height="24" rx="12" fill="#0d1428" stroke="#a855f7" stroke-opacity="0.45"/>
-
-<text x="802" y="36.5" fill="#d8b4fe" font-family="Consolas,ui-monospace,monospace" font-size="9.5" font-weight="700" text-anchor="middle">3 PUBLIC RELEASES</text>
+<rect x="670" y="21" width="206" height="24" rx="12" fill="#0d1428" stroke="#a855f7" stroke-opacity="0.45"/>
+<g transform="translate(678,24)"><rect x="4" y="8" width="10" height="7.5" rx="2" fill="none" stroke="#c4b5fd" stroke-width="1.5"/><path d="M6.2 8V6a2.8 2.8 0 0 1 5.6 0v2" fill="none" stroke="#c4b5fd" stroke-width="1.5"/></g>
+<text x="781" y="36.5" fill="#d8b4fe" font-family="Consolas,ui-monospace,monospace" font-size="9.5" font-weight="700" text-anchor="middle">+19 PRIVATE BUILDS (HIDDEN)</text>
 <rect x="24" y="58" width="273" height="148" rx="15" fill="#131c35" stroke="#263354" stroke-width="1.2"/>
 <rect x="40" y="58" width="64" height="3" rx="1.5" fill="#22d3ee"/>
 <g transform="translate(40,76)"><path d="M3.5 4.2A1.5 1.5 0 0 1 5 2.7h8a1.5 1.5 0 0 1 1.5 1.5v10.6a.5.5 0 0 1-.8.4L9 11.5l-4.7 3.7a.5.5 0 0 1-.8-.4V4.2Z" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-linejoin="round"/></g>
