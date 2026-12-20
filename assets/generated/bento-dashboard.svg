@@ -163,12 +163,12 @@
 <!-- Crystal Glass Donut Ring with Orbiting Specular Halo -->
 <circle cx="132" cy="320" r="54" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" stroke-width="14"/>
 <g transform="rotate(-90 132 320)">
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#38bdf8" stroke-width="14" stroke-dasharray="124.98 214.31" stroke-dashoffset="0.00" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#fde047" stroke-width="14" stroke-dasharray="73.15 266.15" stroke-dashoffset="-128.38" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#34d399" stroke-width="14" stroke-dasharray="71.44 267.85" stroke-dashoffset="-204.93" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#fb7185" stroke-width="14" stroke-dasharray="19.51 319.78" stroke-dashoffset="-279.77" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#a78bfa" stroke-width="14" stroke-dasharray="11.85 327.44" stroke-dashoffset="-302.68" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#67e8f9" stroke-width="14" stroke-dasharray="5.76 333.53" stroke-dashoffset="-317.93" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#38bdf8" stroke-width="14" stroke-dasharray="124.94 214.35" stroke-dashoffset="0.00" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#fde047" stroke-width="14" stroke-dasharray="73.22 266.07" stroke-dashoffset="-128.34" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#34d399" stroke-width="14" stroke-dasharray="71.42 267.87" stroke-dashoffset="-204.97" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#fb7185" stroke-width="14" stroke-dasharray="19.51 319.78" stroke-dashoffset="-279.78" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#a78bfa" stroke-width="14" stroke-dasharray="11.84 327.45" stroke-dashoffset="-302.69" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#67e8f9" stroke-width="14" stroke-dasharray="5.76 333.54" stroke-dashoffset="-317.93" stroke-linecap="butt"/>
   <circle cx="132" cy="320" r="54" fill="none" stroke="#f59e0b" stroke-width="14" stroke-dasharray="3.08 336.21" stroke-dashoffset="-327.09" stroke-linecap="butt"/>
   <circle cx="132" cy="320" r="54" fill="none" stroke="#fb923c" stroke-width="14" stroke-dasharray="2.40 336.89" stroke-dashoffset="-333.57" stroke-linecap="butt"/>
 </g>
