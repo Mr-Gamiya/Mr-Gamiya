@@ -163,14 +163,14 @@
 <!-- Crystal Glass Donut Ring with Orbiting Specular Halo -->
 <circle cx="132" cy="320" r="54" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" stroke-width="14"/>
 <g transform="rotate(-90 132 320)">
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#38bdf8" stroke-width="14" stroke-dasharray="117.45 221.84" stroke-dashoffset="0.00" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#fde047" stroke-width="14" stroke-dasharray="84.21 255.08" stroke-dashoffset="-120.85" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#34d399" stroke-width="14" stroke-dasharray="80.02 259.27" stroke-dashoffset="-208.46" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#fb7185" stroke-width="14" stroke-dasharray="12.59 326.70" stroke-dashoffset="-291.88" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#a78bfa" stroke-width="14" stroke-dasharray="8.46 330.83" stroke-dashoffset="-307.87" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#67e8f9" stroke-width="14" stroke-dasharray="4.98 334.31" stroke-dashoffset="-319.74" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#f59e0b" stroke-width="14" stroke-dasharray="2.53 336.76" stroke-dashoffset="-328.12" stroke-linecap="butt"/>
-  <circle cx="132" cy="320" r="54" fill="none" stroke="#fb923c" stroke-width="14" stroke-dasharray="2.40 336.89" stroke-dashoffset="-334.05" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#38bdf8" stroke-width="14" stroke-dasharray="117.26 222.03" stroke-dashoffset="0.00" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#fde047" stroke-width="14" stroke-dasharray="84.61 254.68" stroke-dashoffset="-120.66" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#34d399" stroke-width="14" stroke-dasharray="79.89 259.40" stroke-dashoffset="-208.67" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#fb7185" stroke-width="14" stroke-dasharray="12.56 326.73" stroke-dashoffset="-291.96" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#a78bfa" stroke-width="14" stroke-dasharray="8.45 330.85" stroke-dashoffset="-307.92" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#67e8f9" stroke-width="14" stroke-dasharray="4.97 334.32" stroke-dashoffset="-319.77" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#f59e0b" stroke-width="14" stroke-dasharray="2.52 336.77" stroke-dashoffset="-328.14" stroke-linecap="butt"/>
+  <circle cx="132" cy="320" r="54" fill="none" stroke="#fb923c" stroke-width="14" stroke-dasharray="2.40 336.89" stroke-dashoffset="-334.06" stroke-linecap="butt"/>
 </g>
 <circle cx="132" cy="320" r="63" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="48 340" stroke-linecap="round">
   <animateTransform attributeName="transform" type="rotate" from="0 132 320" to="360 132 320" dur="10s" repeatCount="indefinite"/>
