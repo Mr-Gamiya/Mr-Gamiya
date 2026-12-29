@@ -67,7 +67,7 @@
 <div align="center">
 
 <!-- TECH-STACK:START -->
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,powershell,java,rust,bash,cpp,docker,dart,firebase,git,github&amp;theme=dark" alt="Auto-detected tech stack across public and private repositories" />
+<img src="https://skillicons.dev/icons?i=ts,py,js,html,css,powershell,java,rust,bash,cpp,docker,dart,firebase,git,github&amp;theme=dark" alt="Auto-detected tech stack across public and private repositories" />
 <!-- TECH-STACK:END -->
 
 <br />
